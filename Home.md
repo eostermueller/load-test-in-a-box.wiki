@@ -18,5 +18,6 @@ To run just the Spring Boot build:
 To launch:
 
 `cd snail4j/backend/target`
+
 `java -jar backend-0.0.1-SNAPSHOT.jar`
 
