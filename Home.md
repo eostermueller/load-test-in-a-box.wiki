@@ -7,6 +7,7 @@ To run both Angular and Spring Boot builds:
 To run just Angular build:
 
 `cd snail4j/frontend/src/main/web`
+
 `ng serve --open --port 8090`
 
 To run just the Spring Boot build:
