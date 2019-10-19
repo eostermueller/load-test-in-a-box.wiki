@@ -1,7 +1,7 @@
 Welcome to the snail4j wiki!
 
 To run both Angular and Spring Boot builds:
-`mvn clean packag
+`mvn clean package`
 
 To run just Angular build:
 `cd snail4j/frontend/src/main/web`
