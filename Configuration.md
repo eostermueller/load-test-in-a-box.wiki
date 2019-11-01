@@ -5,14 +5,23 @@ Running snail4j (java -jar snail4j.jar) creates a folder named .snail4j in the c
 snail4j checks for these subfolders every time it launches, and replaces them (and their contents) if they're absent.
 
 `.snail4j`
+
 `├── apache-maven-3.6.2`
+
 `├── data`
+
 `├── glowroot`
+
 `├── jmeterFiles`
+
 `├── log `
+
 `├── processManager`
+
 `├── repository`
+
 `├── sutApp`
+
 `└── wiremock`
 
 
