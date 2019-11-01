@@ -32,15 +32,8 @@ After 'java -jar snail4j.jar' launches, the install process create snail4j.json 
 
 Documentation for selected elements:
 
-table(
-  [
-    ['json element name', 'Valid values', 'Default', 'Comments' ],
-    ['mavenOnline', 'true/false', 'false', 'set to true when compiling/building snail4j for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository' ],
-  ],
-  {
-    align: ['l', 'c', 'r']
-  }
-)
+* mavenOnline - Set to true when compiling/building snail4j for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository.  Default value:  false.
+* loadGenerationThreads - The number of concurrent threads of load configured in the load generator ( which is currently JMeter).
 
 ### Example file:
 `{`
@@ -48,7 +41,7 @@ table(
   `"loadGenerationThreads" : 3,`
   `"loadGenerationTargetPort" : 8080,`
   `"loadGenerationRampupTimeInSeconds" : 3,`
-  `"loadGenerationDurationInSeconds" : 3,`
+  `"loadGenerationDurationInSeconds" : 3600,`
   `"loadGenerationTargetHost" : "localhost",`
   `"mavenExePath" : "/Users/erikostermueller/.snail4j/apache-maven-3.6.2/bin/mvn",`
   `"mavenOnline" : false,`
