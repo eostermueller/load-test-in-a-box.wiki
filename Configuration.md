@@ -32,7 +32,7 @@ After 'java -jar snail4j.jar' launches, the install process create snail4j.json 
 
 Documentation for selected elements:
 
-* mavenOnline - Set to true when compiling/building snail4j for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository.  Default value:  false.
+* mavenOnline - Set this to true when compiling/building snail4j for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository.  Default value:  false.
 * loadGenerationThreads - The number of concurrent threads of load configured in the load generator ( which is currently JMeter).
 
 ### Example file:
