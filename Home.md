@@ -10,13 +10,6 @@ Welcome to the snail4j wiki!
 
 # Build
 
-## Quick Builds
-
-```
-   "mavenOnline" : true,
-   "snail4jMavenRepo" : false,
-```
-
 ## Build Commands
 To run both Angular and Spring Boot builds:
 
@@ -38,4 +31,13 @@ To launch:
 `cd snail4j/backend/target`
 
 `java -jar backend-0.0.1-SNAPSHOT.jar`
+
+## Quick Builds
+Run the uber jar as shown above.
+it will create user.home/.snail4j/snail4j.json
+Change the following two parameters and kill/restart:
+```
+   "mavenOnline" : true,
+   "snail4jMavenRepo" : false,
+```
 
