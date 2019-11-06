@@ -1,5 +1,15 @@
 Welcome to the snail4j wiki!
 
+# Prerequisites
+
+* java 8+
+* maven
+* npm
+* ng
+
+
+# Build
+
 To run both Angular and Spring Boot builds:
 
 `mvn clean package`
