@@ -10,6 +10,14 @@ Welcome to the snail4j wiki!
 
 # Build
 
+## Quick Builds
+
+```
+   "mavenOnline" : true,
+   "snail4jMavenRepo" : false,
+```
+
+## Build Commands
 To run both Angular and Spring Boot builds:
 
 `mvn clean package`
