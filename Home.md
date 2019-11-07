@@ -13,7 +13,7 @@ Welcome to the snail4j wiki!
 ## Build Commands
 To run both Angular and Spring Boot builds:
 
-`mvn clean package`
+`mvn clean install`
 
 To run just Angular build:
 
@@ -24,7 +24,7 @@ To run just Angular build:
 To run just the Spring Boot build:
 
 `cd snail4j/backend`
-`mvn clean package`
+`mvn clean install`
 
 To launch:
 
