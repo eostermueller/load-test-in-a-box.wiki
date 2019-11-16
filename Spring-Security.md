@@ -1,10 +1,15 @@
 By default, Spring Boot security is disabled.  To enable it, uncomment the following in backend/pom.xml:
 
 ` <!--`
+
      `<dependency>`
+
         `<groupId>org.springframework.boot</groupId>`
+
         `<artifactId>spring-boot-starter-security</artifactId>`
+
       `</dependency>`
+
  `-->`
 
 
