@@ -13,7 +13,7 @@ By default, Spring Boot security is disabled.  To enable it, uncomment the follo
  `-->`
 
 
-Once you get the ```Completed initialization in N ms``` message, navigate to ```localhost:8090``` in your browser.
+Once enabled and snail4j.jar is restarted, you get the ```Completed initialization in N ms``` message, navigate to ```localhost:8090``` in your browser.
 Spring Security is enable by default, so every time you stat the app you'll be presented with screenshot below.  The user is just "user" and the pw is in the stdout log.  
 
 The password for 'user' will be displayed in the stdout like this:
