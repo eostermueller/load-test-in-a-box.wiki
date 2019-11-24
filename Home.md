@@ -6,6 +6,8 @@ Welcome to the snail4j wiki!
 * maven
 * npm
 * ng
+`pushd snail4j/src/main/web`
+`npm install -g @angular/cli`
 
 
 # Build
