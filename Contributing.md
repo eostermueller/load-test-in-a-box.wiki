@@ -27,8 +27,11 @@ Here are a few examples:  [link](https://github.com/eostermueller/havoc2/blob/57
 Using the following API to determine which platform is currently executing.
 
 For example, [this unit test](https://github.com/eostermueller/havoc2/blob/57573a01e46f99c20a46041d18d7796d3271bf27/backend/src/test/java/com/github/eostermueller/snail4j/launcher/agent/ConfigLookupTest.java#L71-L74) assumes Unix, but makes some changes if MS-Wind.
-
-
-
-
-
+```
+        import com.github.eostermueller.snail4j.OS;
+        ...
+        if (OS.getOs().getOsFamily()==OS.OsFamily.Windows) {
+    		myExpectedJavaHome = myExpectedJavaHome.replace("\\", "/");
+    		myExpectedJavaHome = "/" + myExpectedJavaHome;
+    	}
+```
