@@ -10,16 +10,13 @@ So when your unit test and/or your code behaves differently on different platfor
 Use JUnit 5's [@EnabledOnOs](https://junit.org/junit5/docs/current/api/org/junit/jupiter/api/condition/EnabledOnOs.html) to write a separate unit test for each support supported platform (three separate tests).  Better yet, many tests work fine on both Mac and Linux, but require a separate test for MS-Win (two separate tests).  
 Example:
 
-
-> @Test
-
-> @EnabledOnOs({OS.LINUX, OS.MAC})
-
-> public void canCreatePathsBasedOnInstallationHome_unixStyle() {		
-
-> 	Path tjpHome = Paths.get(unix_ABS_PATH_TO_TJP);
-
-> 	Path javaHome = Paths.get(this.unix_JAVA_HOME);
+```
+        @Test
+        @EnabledOnOs({OS.LINUX, OS.MAC})
+        public void canCreatePathsBasedOnInstallationHome_unixStyle() {		
+        	Path tjpHome = Paths.get(unix_ABS_PATH_TO_TJP);
+        	Path javaHome = Paths.get(this.unix_JAVA_HOME);
+```
 
 
 Here are a few examples:  [link](https://github.com/eostermueller/havoc2/blob/57573a01e46f99c20a46041d18d7796d3271bf27/backend/src/test/java/com/github/eostermueller/snail4j/launcher/agent/TestTheTestConfiguration.java#L186)
