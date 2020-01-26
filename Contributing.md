@@ -1,3 +1,10 @@
+# Build
+
+1. Prerequisites:  Java jdk 1.9+, [Maven](http://maven.apache.org/)
+1. Clone or download this repo:  https://github.com/eostermueller/havoc2.git
+1. Follow instructions in [this file](https://github.com/eostermueller/havoc2/blob/master/setenv_package.sh).  Don't forget to set all the variables in the file to the corresponding locations on your machine.  There are a few downloads and a "make database" step here -- this might take you 30 minutes.
+1. run packagingMagic.sh
+1. run 
 
 # Operating System Specific JUnit Tests
 
