@@ -7,7 +7,6 @@
 1. "mvn clean install" .  Keep in mind you might encounter [this defect](https://github.com/eostermueller/havoc2/issues/12).
 
 # Advanced Build Instructions
-`mvn clean install`
 
 To run just Angular build:
 
