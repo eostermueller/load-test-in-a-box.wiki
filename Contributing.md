@@ -20,8 +20,29 @@ To run just the Spring Boot build:
 `mvn clean install`
 
 
+# i18n - Internationalization of User Messages
 
-# Operating System Specific JUnit Tests
+## Java / Server Side
+
+One dreamy day, all critical messages will be displayed in the browser interface.
+But until then, some messages will display in the console or in the log files.
+Use the following technique to internalialize these messages:
+
+`String myError = DefaultFactory.getFactory().getMessages().getNoUdpPortsAvailableBetween((int)cfg.getStartJMeterNonGuiPort(), (int)cfg.getMaxJMeterNonGuiPort())`
+
+...then display that message in the console/log.
+
+To get snail4j to display messages in com.github.eostermueller.snail4j.launcher.Messages_en_CL, add these Java system parameters when starting the snail4j uber jar:
+-Duser.country=CL -Duser.language=en
+
+Elsewise, snail4j will used the locale defined in Locale.getDefault()
+
+All english messages will come from:
+com.github.eostermueller.snail4j.launcher.Messages_en_US: All text messages must be defined here. 
+
+and the messages classes all implement this interface:  com.github.eostermueller.snail4j.launcher.Messages
+
+# Support for Multiple Platforms
 
 Java's [WORA support](https://en.wikipedia.org/wiki/Write_once,_run_anywhere) is unparalleled.  So much works on so many OS's.  But snail4j's heavy process management (launching multiple SUT processes to be load tested) and special install/packaging (a maven.zip and other files are unzipped into the user's home directory at java -jar startup) requires a bit of os-specific treatment.
 
