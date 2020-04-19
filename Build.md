@@ -1,12 +1,17 @@
 Welcome to the snail4j wiki!
 
+# Running Snail4j
+[Download](https://github.com/eostermueller/snail4j/releases) the snail4j Spring Boot uber jar file.
+Run "java -jar snail4j.jar" and browse to localhost:8675
+If you want to build your own uber jar, keep reading :-)
+
 # Prerequisites to Build Snail4j
 
 * [git ](https://git-scm.com/downloads) / git must be in the path
 * java 8+ / java must be in the path
 * [Maven](http://maven.apache.org/) / mvn must be in the path
 * [node](https://nodejs.org) / npm and node must be in the path
-* Angular 9 / ng must be in the path  `npm install -g @angular/cli` 
+* Angular 9 / ng must be in the path  (not sure if this is req'd: `npm install -g @angular/cli` )
 * To build on windows, install [msys2](https://www.msys2.org/) -- this is because the build scripts are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
 
 # Build
@@ -24,8 +29,15 @@ That said, I normally put the build in the background and direct output to a fil
 ```
 ./cleanAndBuild.sh 1> build.log 2>&1 &
 ```
-
-## Quick Builds
+## Quick Build
+Once the full build is done, all Java and Angular changes in snail4j folder can be built like this:
+```
+cd snail4j
+mvn clean install
+```
+...and the output is the Spring Boot uber jar file in snail4j/backend/target/
+ 
+## Development Mode
 Run the uber jar as shown above.
 it will create user.home/.snail4j/snail4j.json
 Set the following two parameters and kill/restart:
