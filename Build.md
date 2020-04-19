@@ -3,6 +3,7 @@ Welcome to the snail4j wiki!
 # Running Snail4j
 [Download](https://github.com/eostermueller/snail4j/releases) the snail4j Spring Boot uber jar file.
 Run "java -jar snail4j.jar" and browse to http://localhost:8675
+
 If you want to build your own uber jar, keep reading :-)
 
 # Prerequisites to Build Snail4j
