@@ -1,25 +1,16 @@
 Welcome to the snail4j wiki!
 
+# Prerequisites to Build Snail4j
 
-
-
-# Prerequisites
-
-* java 8+
-* maven
-* npm
-* ng
-`pushd snail4j/src/main/web`
-`npm install -g @angular/cli`
-
+* [git ](https://git-scm.com/downloads) / git must be in the path
+* java 8+ / java must be in the path
+* [Maven](http://maven.apache.org/) / mvn must be in the path
+* [node](https://nodejs.org) / npm and node must be in the path
+* Angular 9 / ng must be in the path  `npm install -g @angular/cli` 
+* To build on windows, install [msys2](https://www.msys2.org/) -- this is because the build scripts are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
 
 # Build
-## Build Prerequisites
-* npm/node
-* [Maven](http://maven.apache.org/)
-* java 8 or higher
-* git
-* To build on windows, install [msys2](https://www.msys2.org/) -- this is because the build scripts are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
+
 ## Full Build (takes 30-ish minutes)
 Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter and glowroot.
 ```
