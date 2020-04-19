@@ -25,8 +25,15 @@ Why does this take 30-ish minutes? Building a 700mb db and downloading large pac
 ```
 git clone https://github.com/eostermueller/snail4j
 cd snail4j/build
+chmod +x *.sh
 ./cleanAndBuild.sh
 ```
+
+That said, I normally put the build in the background and direct output to a file like this:
+```
+./cleanAndBuild.sh 1> build.log 2>&1 &
+```
+
 ## Quick Builds
 Run the uber jar as shown above.
 it will create user.home/.snail4j/snail4j.json
