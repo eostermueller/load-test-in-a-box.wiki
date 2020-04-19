@@ -1,24 +1,6 @@
-# Build
-
-1. Prerequisites:  Java jdk 1.9+, [Maven (tested with 3.6.3)](http://maven.apache.org/)
-1. Clone or download this repo:  https://github.com/eostermueller/havoc2.git
-1. Follow instructions in [this file](https://github.com/eostermueller/havoc2/blob/master/setenv_package.sh).  Inside the copy of this file on your desktop, don't forget to set all the variables in the file to the corresponding locations on your machine.  There are a few downloads and a "make database" step here -- this might take you 30 minutes.
-1. run packagingMagic.sh
-1. "mvn clean install" .  Keep in mind you might encounter [this defect](https://github.com/eostermueller/havoc2/issues/12).
-
-# Advanced Build Instructions
-
-To run just Angular build:
-
-`cd snail4j/frontend/src/main/web`
-
-`ng serve --open --port 8090`
-
-To run just the Spring Boot build:
-
-`cd snail4j/backend`
-`mvn clean install`
-
+Submitting a pr to snail4j?  
+This page details conventions/approaches required to get your pr accepted.
+[Build instructions are here.](https://github.com/eostermueller/snail4j/wiki/Build)
 
 # i18n - Internationalization of User Messages
 
