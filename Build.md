@@ -37,12 +37,3 @@ mvn clean install
 ```
 ...and the output is the Spring Boot uber jar file in snail4j/backend/target/
  
-## Development Mode
-Run the uber jar as shown above.
-it will create user.home/.snail4j/snail4j.json
-Set the following two parameters and kill/restart:
-```
-   "mavenOnline" : true,
-   "snail4jMavenRepo" : false,
-```
-
