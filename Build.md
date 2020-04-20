@@ -18,18 +18,17 @@ If you want to build your own uber jar, keep reading :-)
 # Build
 
 ## Full Build (takes 30-ish minutes)
-Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter and glowroot.
+Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter, glowroot, others.
 ```
 git clone https://github.com/eostermueller/snail4j
 cd snail4j/build
 chmod +x *.sh
 ./cleanAndBuild.sh
 ```
+The above instructions just produced a EBADPLATFORM error and I got around it by doing two things:
+* use this [workaround](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687)
+* ...and then proceeded with the Quick Build instructions below.
 
-That said, I normally put the build in the background and direct output to a file like this:
-```
-./cleanAndBuild.sh 1> build.log 2>&1 &
-```
 ## Quick Build
 Once the full build is done, all Java and Angular changes in snail4j folder can be built like this:
 ```
