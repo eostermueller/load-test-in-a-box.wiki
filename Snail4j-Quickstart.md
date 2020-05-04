@@ -11,7 +11,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 
 1. Download snail4j-ALPHA.0.0.2.zip
 
-1. Rename file, changing .zip to .jar
+1. Rename downloaded file, changing .zip to .jar
 
 1. java -jar snail4j-ALPHA.0.0.2.jar
 
