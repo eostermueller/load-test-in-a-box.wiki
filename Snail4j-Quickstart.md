@@ -3,7 +3,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 
 * MS-Windows, support coming soon for Mac/Linux
 * Full Java JDK -- a JRE will not suffice.  1.8 or greater.
-* 1.5g of disk space, required for a 1m record database, load generator, monitoring infrastructure, maven, etc...
+* 1.5g of disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc...
 * 12g RAM
 * At least 4 CPU cores, or 2 hyper-threaded cores.
 
