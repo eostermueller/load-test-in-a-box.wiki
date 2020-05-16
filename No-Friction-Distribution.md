@@ -1,4 +1,5 @@
-snail4j aims for a no-friction distribution to quickly reach the largest audience:
+snail4j aims for a no-friction distribution to quickly reach the largest audience.
+So when contributing code to snail4j, keep these things in mind:
 
 * pure-java, to avoid installation hassles.  snail4j must not use [jni](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/), [jna](https://github.com/java-native-access/jna), etc...
 
