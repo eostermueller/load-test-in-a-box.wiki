@@ -4,6 +4,6 @@ snail4j aims for a no-friction distribution to quickly reach the largest audienc
 
 * after the snail4j uber jar is downloaded onto a machine that meets the [[hardware requirements|Snail4j Quickstart]]:
 
-  * Install and running in < 5 minutes.
+  * snail4j will install and run within < 5 minutes.
 
-  * no internet access required -- great for sharing on a usb thumb drive.
+  * snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting.
