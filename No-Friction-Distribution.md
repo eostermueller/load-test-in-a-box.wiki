@@ -6,4 +6,4 @@ snail4j aims for a no-friction distribution to quickly reach the largest audienc
 
   * snail4j will install and run within < 5 minutes.
 
-  * snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting.
+  * running snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting.  This means that all Maven dependencies must be pre-packaged in the snail4j uber jar.  See [this build script for details](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh).
