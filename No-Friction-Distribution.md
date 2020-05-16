@@ -6,9 +6,9 @@ snail4j aims for a no-friction distribution to quickly reach the largest audienc
 
   * snail4j will install and run within < 5 minutes.
 
-  * running snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting, or a conference hall with spotty wireless.  This means that all Maven dependencies must be pre-packaged in the snail4j uber jar.  
+  * running snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting, or a conference hall with spotty wireless.  
 
 # Contributing code to snail4j
 When contributing code to snail4j, here is what "No Friction" means for you:
 * pr's that use jni/jna will not be accepted.
-* During a full build, [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped to C:\Users\MyUser\.snail4j\repository during spring boot startup.
+* This means that all Maven dependencies must be pre-packaged in the snail4j uber jar.  During a full build, [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped to C:\Users\MyUser\.snail4j\repository during spring boot startup.
