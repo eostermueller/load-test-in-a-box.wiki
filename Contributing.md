@@ -2,6 +2,8 @@ Submitting a pr to snail4j?
 This page details conventions/approaches required to get your pr accepted.
 [Build instructions are here.](https://github.com/eostermueller/snail4j/wiki/Build)
 
+# No Friction Distribution.
+To reach the largest audience possible, please familiarize yourself with our [[No Friction Distribution Policy|No Friction Distribution]].
 # i18n - Internationalization of User Messages
 
 ## Java / Server Side
