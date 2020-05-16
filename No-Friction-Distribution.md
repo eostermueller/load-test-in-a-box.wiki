@@ -1,7 +1,7 @@
 snail4j aims for a no-friction distribution to quickly reach the largest audience.
 
 * pure-java, to avoid installation hassles.  snail4j must not use [jni](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/), [jna](https://github.com/java-native-access/jna), etc...
-
+  Most basic performance concerns can be demonstrated without these.
 * after the snail4j uber jar is downloaded onto a machine that meets the [[hardware requirements|Snail4j Quickstart]]:
 
   * snail4j will install and run within < 5 minutes.
