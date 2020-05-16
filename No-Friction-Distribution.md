@@ -11,4 +11,4 @@ snail4j aims for a no-friction distribution to quickly reach the largest audienc
 # 'No Friction' and Code Contributions
 When contributing code to snail4j, here is what "No Friction" means for you:
 * pr's that use jni/jna will not be accepted.
-* All Maven dependencies (and other ones too :-) ), except for a 1.8 jdk or greater, must be pre-packaged in the snail4j uber jar.  During a full build, [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped to C:\Users\MyUser\.snail4j\repository during spring boot startup.
+* All Maven dependencies (and other ones too :-) ), except for a 1.8 jdk or greater, must be pre-packaged in the snail4j uber jar.  During a full build ([[doc here|build]]), [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped to C:\Users\MyUser\.snail4j\repository during spring boot startup.
