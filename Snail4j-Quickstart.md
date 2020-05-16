@@ -1,11 +1,12 @@
 Once you've got the prerequisites and Snail4j uber jar is downloaded, the install will take less than 5 minutes. 
 # Prerequisites
 
+* Hardware requirements:
+  * 12g RAM
+  * At least 4 CPU cores, or 2 hyper-threaded cores.
 * MS-Windows, support coming soon for Mac/Linux
 * Full Java JDK -- a JRE will not suffice.  1.8 or greater.  The java executable must be in the system path.
-* 1.5g of available disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc...
-* 12g RAM
-* At least 4 CPU cores, or 2 hyper-threaded cores.
+* 1.5g of available disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc... into c:\Users\MyUser\.snail4j.
 
 # Download and Run
 
