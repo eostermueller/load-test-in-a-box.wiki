@@ -1,6 +1,6 @@
 snail4j aims for a no-friction distribution to quickly reach the largest audience.
 
-* There is just one file to download: the snail4j uber jar.  Just "java -jar" to launch, and then you can orchestrate load tests from your browser pointing to localhost:8675.
+* Besides a 1.8 or greater JDK, there is just one file to download: the snail4j uber jar.  Just "java -jar" to launch, and then you can orchestrate load tests from your browser pointing to localhost:8675.
 * pure-java, to avoid installation hassles.  snail4j must not use [jni](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/), [jna](https://github.com/java-native-access/jna), etc...
   Most basic performance concerns can be demonstrated without these.
 * after the snail4j uber jar is downloaded onto a machine that meets the [[hardware requirements|Snail4j Quickstart]]:
