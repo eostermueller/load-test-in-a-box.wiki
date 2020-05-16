@@ -2,8 +2,8 @@ snail4j aims for a no-friction distribution to quickly reach the largest audienc
 
 * pure-java, to avoid installation hassles.  snail4j must not include [jni](https://docs.oracle.com/javase/8/docs/technotes/guides/jni/), [jna](https://github.com/java-native-access/jna), etc...
 
-* after snail4j uber jar is downloaded:
+* after snail4j uber jar is downloaded onto a machine that meets the hardware requirements:
 
-  * < 5 minute install
+  * Install and running in < 5 minutes.
 
   * no internet access required -- great for sharing on a usb thumb drive.
