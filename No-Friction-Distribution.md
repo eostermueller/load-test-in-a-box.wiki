@@ -7,4 +7,5 @@ So when contributing code to snail4j, keep these things in mind:
 
   * snail4j will install and run within < 5 minutes.
 
-  * running snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting.  This means that all Maven dependencies must be pre-packaged in the snail4j uber jar.  During a full build, [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped during spring boot startup.
+  * running snail4j requires no internet access -- great for sharing on a usb thumb drive in classroom setting.  This means that all Maven dependencies must be pre-packaged in the snail4j uber jar.  **For a developer contributing code to snail4j:** 
+ During a full build, [this build script](https://github.com/eostermueller/snail4j/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the snail4j uber jar, and is unzipped to C:\Users\MyUser\.snail4j\repository during spring boot startup.
