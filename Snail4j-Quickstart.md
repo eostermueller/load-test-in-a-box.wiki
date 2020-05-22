@@ -9,7 +9,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 * 1.5g of available disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc... into c:\Users\MyUser\.snail4j.
 
 # Download and Run
-[This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c&t=15s) shows the detail.
+[This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c) shows the detail.
 
 1. Download [snail4j_ALPHA-0.0.4.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.4/snail4j-ALPHA-0.0.4.zip)
 
