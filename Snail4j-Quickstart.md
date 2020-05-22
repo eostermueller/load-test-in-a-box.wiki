@@ -11,11 +11,11 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 # Download and Run
 [This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c&t=15s) shows the detail.
 
-1. Download [snail4j_ALPHA.0.0.3.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.3/snail4j-ALPHA.0.0.3.zip)
+1. Download [snail4j_ALPHA.0.0.4.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.4/snail4j-ALPHA.0.0.4.zip)
 
 1. Rename downloaded file, changing .zip to .jar
 
-1. java -jar snail4j-ALPHA.0.0.2.jar
+1. java -jar snail4j-ALPHA.0.0.4.jar
 Wait for this "Install Finished" message:
 
         `2020-05-19 00:09:13.630  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Install finished.  Ready to load test!`
