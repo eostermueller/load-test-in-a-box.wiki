@@ -1,8 +1,9 @@
 Once you've got the prerequisites and Snail4j uber jar is downloaded, the install will take less than 5 minutes. 
 # Prerequisites
 
+* The JAVA_HOME env variable must be set [doc](https://github.com/eostermueller/snail4j/wiki/JDK-Setup)
 * Hardware requirements:
-  * 12g RAM
+  * 8g RAM
   * At least 4 CPU cores, or 2 hyper-threaded cores.
 * MS-Windows and Mac, support coming soon for Linux
 * Full Java JDK -- a JRE will not suffice.  1.8 or greater.  The java executable must be in the system path.
