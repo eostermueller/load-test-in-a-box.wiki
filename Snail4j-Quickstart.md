@@ -17,7 +17,8 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 1. Rename downloaded file, changing .zip to .jar
 
 1. java -jar snail4j-ALPHA.0.0.4.jar
-Wait for this "Install Finished" message:
+
+  Wait for this "Install Finished" message:
 
   ![](https://user-images.githubusercontent.com/175773/84147567-3c45b500-aa23-11ea-8c68-dd3d3cb2eb47.png)
 
