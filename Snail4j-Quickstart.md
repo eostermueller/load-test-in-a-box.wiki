@@ -19,15 +19,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 1. java -jar snail4j-ALPHA.0.0.4.jar
 Wait for this "Install Finished" message:
 
-        `2020-05-19 00:09:13.630  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Install finished.  Ready to load test!`
-        `2020-05-19 00:09:13.660  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : JMeter non-gui port is [4445].  Start [4445] and max port [4485].`
-        `2020-05-19 00:09:14.663  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Snail4j Port status: Name=Wiremock, Hostname=localhost,Property=wiremockPort,port=11675`
-
-        `2020-05-19 00:09:15.663  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Snail4j Port status: Name=H2, Hostname=localhost,Property=h2Port,port=10675`
-
-        `2020-05-19 00:09:16.664  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Snail4j Port status: Name=SUT, Hostname=localhost,Property=sutAppPort,port=9675`
-
-        `2020-05-19 00:09:17.666  INFO 14772 --- [           main] c.g.e.snail4j.SpringBootSnail4J          : Snail4j Port status: Name=Glowroot, Hostname=localhost,Property=glowrootPort,port=12675`
+  ![](https://user-images.githubusercontent.com/175773/84147567-3c45b500-aa23-11ea-8c68-dd3d3cb2eb47.png)
 
 1. Navigate to http://localhost:8675
 
