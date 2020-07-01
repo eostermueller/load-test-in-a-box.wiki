@@ -19,6 +19,7 @@ If you want to build your own uber jar, keep reading :-)
 
 ## Full Build (takes 30-ish minutes)
 Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter, glowroot, others.
+Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the Snail4j java agent.
 ```
 git clone https://github.com/eostermueller/snail4j
 cd snail4j/build
