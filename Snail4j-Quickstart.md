@@ -15,8 +15,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 1. Download [snail4j_ALPHA-0.0.7.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.6/snail4j-ALPHA-0.0.7.zip)
 
 1. java -jar snail4j-ALPHA.0.0.7.zip
-
-  Wait for this message:
+Wait for this message:
 
     ```
          _______. __    __    ______   ______  _______     _______.     _______.
