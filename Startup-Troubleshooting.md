@@ -40,3 +40,12 @@ Identify and stop the process that's listening on port 8675 or configure this ap
 Either navigate to http://localhost:8675/ to use the snail4j that's already running.
 Or, type "jcmd" from the prompt to get a list of running java process IDs (pids) and then kill the snail4j pid and restart.
 To kill the process use 'taskkill /PID <myPid>' (Windows) or 'kill <myPid>' on linux and mac.
+
+# Problem #3
+```
+ java.lang.ClassFormatError: Incompatible magic value 1937075759 in class file sun/reflect/Reflection
+```
+On a mac, JAVA_HOME and java executable are different versions.
+## FIX:
+
+[Use these instructions](https://stackoverflow.com/questions/21964709/how-to-set-or-change-the-default-java-jdk-version-on-os-x/24657630#24657630) to point JAVA_HOME to the java executable you want to run.
