@@ -1,4 +1,4 @@
-# Problem #1: Your java executable is from a JRE instead of a JDK
+# Problem #1: java executable is from a JRE instead of a JDK
 ```
 ########################################
 ########################################
@@ -20,3 +20,23 @@ Number if install issues: 1
 ########################################
 com.github.eostermueller.snail4j.Snail4jException: [1] install prechecks failed.
 ```
+
+# Problem #2: Snail4j is already started
+```
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8675 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8675 or configure this application to listen on another port.
+
+```
+## FIX:
+Either navigate to http://localhost:8675/ to use the snail4j that's already running.
+Or, type "jcmd" from the prompt to get a list of running java process IDs (pids) and then kill the snail4j pid and restart.
+To kill the process use 'taskkill /PID <myPid>' (Windows) or 'kill <myPid>' on linux and mac.
