@@ -12,15 +12,20 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 # Download and Run
 [This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c) shows how to launch (and shutdown) a snail4j load test.
 
-1. Download [snail4j_ALPHA-0.0.6.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.6/snail4j-ALPHA-0.0.6.zip)
+1. Download [snail4j_ALPHA-0.0.7.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.6/snail4j-ALPHA-0.0.7.zip)
 
-1. Rename downloaded file, changing .zip to .jar
+1. java -jar snail4j-ALPHA.0.0.7.zip
 
-1. java -jar snail4j-ALPHA.0.0.5.jar
+  Wait for this message:
 
-  Wait for this "Install Finished" message:
-
-  ![](https://user-images.githubusercontent.com/175773/84147567-3c45b500-aa23-11ea-8c68-dd3d3cb2eb47.png)
+```
+     _______. __    __    ______   ______  _______     _______.     _______.
+    /       ||  |  |  |  /      | /      ||   ____|   /       |    /       |
+   |   (----`|  |  |  | |  ,----'|  ,----'|  |__     |   (----`   |   (----`
+    \   \    |  |  |  | |  |     |  |     |   __|     \   \        \   \
+.----)   |   |  `--'  | |  `----.|  `----.|  |____.----)   |   .----)   |
+|_______/     \______/   \______| \______||_______|_______/    |_______/
+```
 
 1. Navigate to http://localhost:8675
 
