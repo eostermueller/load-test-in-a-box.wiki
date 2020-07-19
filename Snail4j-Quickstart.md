@@ -12,7 +12,7 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 # Download and Run
 [This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c) shows how to launch (and shutdown) a snail4j load test.
 
-1. Download [snail4j-ALPHA-0.0.7.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.6/snail4j-ALPHA-0.0.7.zip)
+1. Download [snail4j-ALPHA-0.0.7.zip](https://github.com/eostermueller/snail4j/releases/download/ALPHA.0.0.7/snail4j-ALPHA-0.0.7.zip)
 
 1. Run 'java -jar snail4j-ALPHA.0.0.7.zip' .... and wait for this message:
 
