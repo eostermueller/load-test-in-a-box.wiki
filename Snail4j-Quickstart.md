@@ -26,7 +26,6 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
     .----)   |   |  `--'  | |  `----.|  `----.|  |____.----)   |   .----)   |
     |_______/     \______/   \______| \______||_______|_______/    |_______/
     ```
-
 1. Navigate to http://localhost:8675
 
 1. Start the SUT and load generator (both check boxes).
