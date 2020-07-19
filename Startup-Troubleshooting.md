@@ -2,24 +2,31 @@
 ```
 ########################################
 ########################################
-####                               #####
+####
 #### Start of Snail4j Install
-####                               #####
-########################################
-########################################
-Maven online mode: false
-snail4j maven repo location: true
-JRE was used to launch snail4j uber jar.  Snail4j instead requires a JDK.  Path to JRE that was used:: C:\java\jre8\bin
-Number if install issues: 1
-########################################
-########################################
-####                               #####
+####
+####
+#### INFO:  Sure looks like you launched a JRE.  Snail4j requires a JDK.  Path to JRE that was used::
+####                    C:\java\jre8\bin
+#### INFO:  Attempting to use JAVA_HOME value to locate Java Compiler executable.
+####                     JAVA_HOME=C:\java\java-1.8.0-openjdk-1.8.0.252-2.b09.ojdkbuild.windows.x86_64\java-1.8.0-openjdk-1.8.0.252-2.b09.ojdkbuild.windows.x86_64
+#### ERROR: Mismatched JAVA_HOME error.  The java executable and JAVA_HOME environment variable are from different java installations.
+JAVA_HOME=C:\java\java-1.8.0-openjdk-1.8.0.252-2.b09.ojdkbuild.windows.x86_64\java-1.8.0-openjdk-1.8.0.252-2.b09.ojdkbuild.windows.x86_64
+Current Java=C:\java\jre8\bin
+#### INFO:  Number if install issues: 1
+####
+####
 #### Snail4j Install Failed
-####                               #####
+####
+####
 ########################################
 ########################################
-com.github.eostermueller.snail4j.Snail4jException: [1] install prechecks failed.
-```
+ _______    ___       __   __
+|   ____|  /   \     |  | |  |
+|  |__    /  ^  \    |  | |  |
+|   __|  /  /_\  \   |  | |  |
+|  |    /  _____  \  |  | |  `----.
+|__|   /__/     \__\ |__| |_______|```
 
 # Problem #2: Snail4j is already started
 ```
