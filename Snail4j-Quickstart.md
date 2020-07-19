@@ -31,3 +31,5 @@ Once you've got the prerequisites and Snail4j uber jar is downloaded, the instal
 1. Chose which code to apply load to. "Step 2: Choose Workload"
 
 1. Open a separate browser tab to http://localhost:12675 to view performance metrics.
+
+1. [This wiki page](Startup-Troubleshooting) will help troubleshoot startup problems.
