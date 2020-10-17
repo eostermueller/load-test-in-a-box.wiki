@@ -38,3 +38,23 @@ mvn clean install
 ```
 ...and the output is the Spring Boot uber jar file in snail4j/backend/target/
  
+# Angular with Live Reload
+
+Start the backend spring boot on port 8679:
+```
+cd snail4j\build
+java -jar ..\backend\target\backend-0.0.2-SNAPSHOT.jar
+```
+
+Start the Angular UI in "--liveReload" mode.  Live changes to the angular project will be automatically rendered.
+```
+cd snail4j/frontend/src/main/web
+npm start
+```
+... and this will open the browser to localhost:4200.
+Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).
+
+
+```
+http://localhost:4200
+```
