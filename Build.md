@@ -39,20 +39,24 @@ mvn clean install
 ...and the output is the Spring Boot uber jar file in snail4j/backend/target/
  
 # Angular with Live Reload
+If you're running all of snail4j from the uber jar, you have to re-run the entire build to see even trivial UI changes.
+ugh I can't stand waiting that long.
+This approach shows you how to run snail4j in development and git your UI code to refresh immediately when you make even trivial changes.
+Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).  For details, see ./frontend/src/main/web/proxy.conf.json.
 
-Start the backend spring boot on port 8679:
+
+Step 1: Start the backend spring boot on port 8679:
 ```
 cd snail4j\build
 java -jar ..\backend\target\backend-0.0.2-SNAPSHOT.jar
 ```
 
-Start the Angular UI in "--liveReload" mode.  Live changes to the angular project will be automatically rendered.
+Step 2: Start the Angular UI in "--liveReload" mode.  Live changes to the angular project will be automatically rendered.
 ```
 cd snail4j/frontend/src/main/web
 npm start
 ```
 ... and this will open the browser to localhost:4200
-Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).  For details, see ./frontend/src/main/web/proxy.conf.json.
 
 
 
