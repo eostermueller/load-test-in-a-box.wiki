@@ -51,8 +51,9 @@ Start the Angular UI in "--liveReload" mode.  Live changes to the angular projec
 cd snail4j/frontend/src/main/web
 npm start
 ```
-... and this will open the browser to localhost:4200.
-Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).
+... and this will open the browser to localhost:4200
+Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).  For details, see ./frontend/src/main/web/proxy.conf.json.
+
 
 
 ```
