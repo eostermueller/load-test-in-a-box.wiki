@@ -17,9 +17,7 @@ If you want to build your own uber jar, keep reading :-)
 
 # Why so complicated?
 Why is the build so complicated, requiring lots of doc (this page) to explain?
-Because it takes code/work to "eliminate the barriers" to load testing and tuning, which is one major goal of this project.
-A lot of complexity from the work to implement [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution).
-Would love to get someone to port my bash scripts in snail4j/build to ANT or similar.
+Its mostly because of snailj's [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy, which is an essential ingredient for encouraging more load testing, more tuning.
 
 # Build
 
