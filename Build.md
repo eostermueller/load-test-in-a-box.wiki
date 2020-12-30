@@ -92,3 +92,30 @@ At this point, there will be two Angular deployments at your fingertips!!!! Very
 The UI at localhost:4200 will be freshly updated code.
 The UI at localhost:8675 will be out of date.  Beware!!!
 
+## Quick Build C: The Workload Java API
+If you're making changes to any files (all java code) downstream from here, pay attention!
+```
+snail4j/workload
+```
+
+NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
+These steps make it all better.  Isn't that what you want?  
+#### Step 1
+Make hour code changes, JUnit tests, whatever.
+#### Step 2
+To make sure your code compiles and JUnit tests runs, run Quick Build A
+If your IDE compile works, and you shamelessly don't care about Junit test, then you can skip this.
+#### Step 3
+cd snail4j/build
+./packageMavenRepo.sh
+#### Step 4
+Windows:
+```
+rmdir /q /s %USERPROFILE%\.snail4j\repository
+```
+Bash:
+```
+rm -rf ~/.snail4j/repository
+```
+#### Step 5
+Re-run Quick Build A
