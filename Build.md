@@ -18,6 +18,8 @@ If you want to build your own uber jar, keep reading :-)
 # Why so complicated?
 Why is the build so complicated, requiring lots of doc (this page) to explain?
 Its mostly because of snailj's [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy, which is an essential ingredient for encouraging more load testing, more tuning.
+This project suffers the extra build complexity because it's part of the prime directive.
+So yes it's complicated, but this page should make it easier.
 
 # Build
 
