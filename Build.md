@@ -15,6 +15,12 @@ If you want to build your own uber jar, keep reading :-)
 * Angular 9 / ng must be in the path  (not sure if this is req'd: `npm install -g @angular/cli` )
 * To build on windows, install [msys2](https://www.msys2.org/) -- this is because the build scripts are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
 
+# Why so complicated?
+Why is the build so complicated, requiring lots of doc (this page) to explain?
+Because it takes code/work to "eliminate the barriers" to load testing and tuning, which is one major goal of this project.
+A lot of complexity from the work to implement [No Friction Distribution].
+Would love to get someone to port my bash scripts in snail4j/build to ANT or similar.
+
 # Build
 
 ## Full Build (takes 30-ish minutes)
@@ -71,8 +77,8 @@ I launch the UI like this:
 cd snail4j/frontend/src/main/web
 code .
 ```
-
-But your soul is safe my friend. There's a faster way:  meet Angular's --liveReload parameter!!!!! Just save changes to your UI files (most things downstream from snail4j/frontend), and the build will auto-compiles/deploy all client changes, but read read on for one key caveat.
+Now, meet Angular's --liveReload parameter that will save your soul.
+Just save changes to your UI files (most things downstream from snail4j/frontend), and the build will auto-compiles/deploy all client changes, but read read on for one key caveat.
 
 The tasty magic inside ./frontend/src/main/web/proxy.conf.json makes this possible, which was shamelessly stolenFrom [here](https://stackoverflow.com/a/51750684/2377579).
 
@@ -90,7 +96,12 @@ npm start
 
 At this point, there will be two Angular deployments at your fingertips!!!! Very Weird, but true.
 The UI at localhost:4200 will be freshly updated code.
-The UI at localhost:8675 will be out of date.  Beware!!!
+The UI at localhost:8675 will be out of date -- Beware!!!
+
+#### Step 4: autoload
+Now, leave the "npm start" cmd.exe window open, as well as the browser opened to "localhost:4200"
+If you make and save another code change in your ts/html editor, ng will automatically recompile and reload your changes.  magic.
+This is immensely helpful for experimenting with HTML layouts, .css, angular approaches, whatever.
 
 ## Quick Build C: The Workload Java API
 If you're making changes to any files (all java code) downstream from here, pay attention!
@@ -101,7 +112,7 @@ snail4j/workload
 NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
 These steps make it all better.  Isn't that what you want?  
 #### Step 1
-Make hour code changes, JUnit tests, whatever.
+Make your code changes, JUnit tests, whatever.
 #### Step 2
 To make sure your code compiles and JUnit tests runs, run Quick Build A
 If your IDE compile works, and you shamelessly don't care about Junit test, then you can skip this.
