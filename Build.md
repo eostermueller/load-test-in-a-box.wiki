@@ -103,21 +103,45 @@ Now, leave the "npm start" cmd.exe window open, as well as the browser opened to
 If you make and save another code change in your ts/html editor, ng will automatically recompile and reload your changes.  magic.
 This is immensely helpful for experimenting with HTML layouts, .css, angular approaches, whatever.
 
+## Quick Build D1: System Under Test (SUT) / Just for Experimentation
+Wanna see your own code run in snail4j?  
+Quick Build D1 is for experimenting for yourself. <<<<<< THIS SECTION
+Quick Build D2 is for making a PR to add code that will be distributed with snail4j.
+
+#### Step 0
+[Follow these instructions](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) to launch snail4j.
+#### Step 1
+Add code that you like to load test to the maven project here: %USERPROFILE%\.snail4j\sutApp
+
+#### Step 2
+Annotate your code with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
+#### Step 3
+Browser to localhost:9876, restart the system under test by removing the check box, adding to back.
+TODO ADD SCREENSHOT
+#### Step 4
+Also, in the UI, put a check box next to the code you want to run.
+TODO ADD SCREENSHOT
+## Quick Build D2: System Under Test (SUT) / Contributing to Snail4j
+Wanna see your own code run in snail4j?  
+Quick Build D1 is for experimenting for yourself. 
+Quick Build D2 is for making a PR to add code that will be distributed with snail4j.   <<<<<< THIS SECTION
+
 ## Quick Build C: The Workload Java API
 Workload API source code is here:
 ```
 snail4j/workload
 ```
-If you're making changes to any files (all java code) downstream from here, pay attention, lest you lose hours/days of precious time/sanity.
+WARNING:  NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
 
 The Workload API supports a REST API that
 * Uses [this API](https://github.com/classgraph/classgraph) to discover all code annotated with the [@Load annotation](https://github.com/eostermueller/snail4j/blob/master/workload/src/main/java/com/github/eostermueller/snail4j/workload/annotations/Load.java).  [Here is an example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30) of some code annotated like this.
 * displays list for the end user of code to run.
-* Allows end user to instantaneously change which code is running, so performance differences are more obvious.
+* Allows end user to instantaneously change which code is running, so performance differences can more easily be compared, as in "that code was slow, this is fast"
 * Display names of class/method of current running code.
 
-NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
-These steps make it all better.  Isn't that what you want?  
+snail4j/workload/pom.xml builds a jar file and installs it to your default local Maven repository.
+The following steps make that jar file available to snail4j's copy of the Maven repository (yes it literally has its own copy, stored in %USERPROFILE%\.snail4j\repository).
+
 #### Step 1
 Make your code changes, JUnit tests, whatever.
 #### Step 2
