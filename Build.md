@@ -82,7 +82,7 @@ Just save changes to your UI files (most things downstream from snail4j/frontend
 
 The tasty magic inside ./frontend/src/main/web/proxy.conf.json makes this possible, which was shamelessly stolenFrom [here](https://stackoverflow.com/a/51750684/2377579).
 
-#### Step 1: Start the backend spring boot on port 8679:
+#### Step 1: Start the backend spring boot (defaults to port 8679)
 ```
 cd snail4j\build
 java -jar ..\backend\target\backend-0.0.2-SNAPSHOT.jar
@@ -104,10 +104,17 @@ If you make and save another code change in your ts/html editor, ng will automat
 This is immensely helpful for experimenting with HTML layouts, .css, angular approaches, whatever.
 
 ## Quick Build C: The Workload Java API
-If you're making changes to any files (all java code) downstream from here, pay attention!
+Workload API source code is here:
 ```
 snail4j/workload
 ```
+If you're making changes to any files (all java code) downstream from here, pay attention, lest you lose hours/days of precious time/sanity.
+
+The Workload API supports a REST API that
+* Uses [this API](https://github.com/classgraph/classgraph) to discover all code annotated with the [@Load annotation](https://github.com/eostermueller/snail4j/blob/master/workload/src/main/java/com/github/eostermueller/snail4j/workload/annotations/Load.java).  [Here is an example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30) of some code annotated like this.
+* displays list for the end user of code to run.
+* Allows end user to instantaneously change which code is running, so performance differences are more obvious.
+* Display names of class/method of current running code.
 
 NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
 These steps make it all better.  Isn't that what you want?  
