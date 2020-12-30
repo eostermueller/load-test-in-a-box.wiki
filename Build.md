@@ -22,6 +22,7 @@ This project suffers the extra build complexity because it's part of the prime d
 So yes it's complicated, but this page should make it easier.
 
 # Build
+These steps generally do not require a deep understanding of the snail4j No Friction Deployment -- but they can certainly help you understand it.
 
 ## Full Build (takes 30-ish minutes)
 Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter, glowroot, others.
@@ -54,6 +55,9 @@ If you want (and you do) to avoid repeatedly executing the 30 minute build proce
      ├───javaPerformanceTroubleshooting → Build/population of 700mb H2 db.
 
 ```
+
+# Quick Build - Introduction
+All these Quick Build sections, with the exception of Quick Build D1, requires that you do the full 30 minute build above FIRST FIRST FIRST.
 
 ## Quick Build A - Build the Snail4j Java code.
 Approximate build time:  60-ish seconds.
@@ -124,7 +128,32 @@ TODO ADD SCREENSHOT
 ## Quick Build D2: System Under Test (SUT) / Contributing to Snail4j
 Wanna see your own code run in snail4j?  
 Quick Build D1 is for experimenting for yourself. 
+
 Quick Build D2 is for making a PR to add code that will be distributed with snail4j.   <<<<<< THIS SECTION
+
+#### Step 1
+Add code that you like to load test to the maven project here: tjp2 (see the Source Tree section above to find where tjp2 is).
+
+#### Step 2
+Annotate your code with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
+#### Step 3
+```
+cd snail4j/build
+./postInstallDepsRefresh.sh
+```
+#### Step 4
+Browser to localhost:9876, restart the system under test by removing the check box, adding to back.
+TODO ADD SCREENSHOT
+#### Step 5
+Also, in the UI, put a check box next to the code you want to run.
+TODO ADD SCREENSHOT
+
+Browser to localhost:9876, restart the system under test by removing the check box, adding to back.
+TODO ADD SCREENSHOT
+#### Step 5
+Also, in the UI, put a check box next to the code you want to run.
+TODO ADD SCREENSHOT
+
 
 ## Quick Build C: The Workload Java API
 Workload API source code is here:
