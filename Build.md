@@ -36,7 +36,7 @@ The above instructions just produced a EBADPLATFORM error and I got around it by
 * use this [workaround](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687)
 * ...and then proceeded with the Quick Build instructions below.
 
-# Big Picture
+## Source Tree -- Big Picture
 The instructions above will create the folder structure below.
 I've labeled A,B,C,D on the spots where most development will happen.
 If you want (and you do) to avoid repeatedly executing the 30 minute build process mentioned above, look for the A,B,C and D "quick build" instructions below.
