@@ -30,36 +30,65 @@ The above instructions just produced a EBADPLATFORM error and I got around it by
 * use this [workaround](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687)
 * ...and then proceeded with the Quick Build instructions below.
 
-## Quick Build
-Once the full build is done, all Java and Angular changes in snail4j folder can be built like this:
+# Big Picture
+The instructions above will create the folder structure below.
+I've labeled A,B,C,D on the spots where most development will happen.
+If you want (and you do) to avoid repeatedly executing the 30 minute build process mentioned above, look for the A,B,C and D "quick build" instructions below.
 ```
-cd snail4j
-mvn clean install
+     ├───snail4j
+  A  │   ├───backend → The “agent”.  REST api for launching SUT, H2, Wiremock
+     │   ├───build → I use these bash scripts every day from MSWindows MSYS2 bash shell.
+  B  │   ├───frontend → Angular 9 source code for UI
+     │   ├───jmeterFiles → jmeter .jmx “plan” files for applying load.
+     │   ├───processManager → maven configuration for launching SUT, H2, Wiremock
+     │   ├───wiremock → configuration for defining rq/rs to HTTP mock server.
+  C  │   └───workload → REST api use to instantaneously alter the running workload.
+  D  └───tjp2 → java performance defects/fixes, aka the workload.
+     ├───h2_maven_plugin → A launcher for more recent version of H2
+     ├───javaPerformanceTroubleshooting → Build/population of 700mb H2 db.
+
+```
+
+## Quick Build A - Build the Snail4j Java code.
+Approximate build time:  60-ish seconds.
+To launch a Quick Build A:
+```
+cd snail4j/build
+./simpleBuild.sh
 ```
 ...and the output is the Spring Boot uber jar file in snail4j/backend/target/
+Launch it with "java -jar myUber.jar" and then navigate to http://localhost:8675 to see the Snail4j UI.
  
-# Angular with Live Reload
-If you're running all of snail4j from the uber jar, you have to re-run the entire build to see even trivial UI changes.
-ugh I can't stand waiting that long.
-This approach shows you how to run snail4j in development and git your UI code to refresh immediately when you make even trivial changes.
-Technique stolen from [here](https://stackoverflow.com/a/51750684/2377579).  For details, see ./frontend/src/main/web/proxy.conf.json.
+## Quick Build B: Angular UI Code
+Approximate build time:  10-ish seconds.
 
+This requires a bit of explanation. You can take the safe route for building your UI code and just run Quick Build A, above.  It will successfully deploy Angular code changes into the uber jar.....but waiting 60 seconds to see the results of a trivial UI tweak will suck the life from your soul, guaranteed.
+To save your soul from imminent death, read on for details.
 
-Step 1: Start the backend spring boot on port 8679:
+You can use any editor you want for TypeScript/Angular/HTML changes, but I use MS visual code.  https://code.visualstudio.com/
+I launch the UI like this:
+```
+cd snail4j/frontend/src/main/web
+code .
+```
+
+But your soul is safe my friend. There's a faster way:  meet Angular's --liveReload parameter!!!!! Just save changes to your UI files (most things downstream from snail4j/frontend), and the build will auto-compiles/deploy all client changes, but read read on for one key caveat.
+
+The tasty magic inside ./frontend/src/main/web/proxy.conf.json makes this possible, which was shamelessly stolenFrom [here](https://stackoverflow.com/a/51750684/2377579).
+
+#### Step 1: Start the backend spring boot on port 8679:
 ```
 cd snail4j\build
 java -jar ..\backend\target\backend-0.0.2-SNAPSHOT.jar
 ```
-
-Step 2: Start the Angular UI in "--liveReload" mode.  Live changes to the angular project will be automatically rendered.
+#### Step 2: Start the Angular UI in "--liveReload" mode.  Live changes to the angular project (snail4j/frontend/*) will be automatically rendered.
 ```
 cd snail4j/frontend/src/main/web
 npm start
 ```
-... and this will open the browser to localhost:4200
+#### Step 3: Launch Browser to localhost:4200 instead of localhost:8675
 
+At this point, there will be two Angular deployments at your fingertips!!!! Very Weird, but true.
+The UI at localhost:4200 will be freshly updated code.
+The UI at localhost:8675 will be out of date.  Beware!!!
 
-
-```
-http://localhost:4200
-```
