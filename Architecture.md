@@ -7,7 +7,7 @@ When you launch with "java -jar mySnail4j.jar", the following install to the ".s
 * a sample spring boot application, 
 * an H2 database with a few million rows of data.
 * wiremock HTTP server that acts as a backend system.
-* as well as glowroot.org monitoring.
+* monitoring from glowroot.org
 
 
 
