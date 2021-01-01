@@ -1,4 +1,4 @@
-Snail4j is essentially a load-test-in-a-box.
+Snail4j is a load-test-in-a-box.  It comes distributed as a single uber jar file.
 Here's how its implemented:
 A Spring Boot Uber Jar web app starts/stops processes that are installed to your desktop's home directory (much like [Jenkins ](https://www.jenkins.io/) )
  
