@@ -15,11 +15,11 @@ Are your people trained to use the monitoring tools?
 Would like to enable PAW to run through a script of defects that run underneath a prospective monitoring system, to verify all the right diagnostic information is available.  You could also assess your team's ability to understand/navigate the monitoring tool(s).
 The script might look like the following.
 [This load specification language from Taurus](https://gettaurus.org/docs/YAMLTutorial/) could be used/stolen/emulated.
-```````
+```
 Run defect A for 5 minutes.
 Pause for 1 minute
 Run defect B for 10 minutes (perhaps include some load parameters).
-Run defects F,T,X,R and Z for 10 minutes
+In parallel, run defects F,T,X,R and Z for 10 minutes
 ```
 ....etc
 
