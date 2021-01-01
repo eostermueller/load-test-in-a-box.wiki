@@ -4,7 +4,7 @@ Welcome to the snail4j wiki!
 
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
-If you want to build the Snail4j ubar jar, keep reading :-)
+If you want to build the Snail4j uber jar, keep reading :-)
 
 # Prerequisites to Build Snail4j
 
@@ -24,7 +24,7 @@ Not only is it complicated, the main build takes 30-ish minutes.  Why?
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
 
-So yes it's complicated, but this page should make it easier.
+So yes it's complicated, but this page should make it easier.  Also, have a look at the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture).
 
 # Build
 These steps generally do not require a deep understanding of the snail4j No Friction Deployment -- but they can certainly help you understand it.
