@@ -18,15 +18,19 @@ If you want to build the Snail4j ubar jar, keep reading :-)
 
 # Why so complicated?
 Why is the build so complicated, requiring lots of doc (this page) to explain?
-Its mostly because of snailj's [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy, which is an essential ingredient for encouraging more load testing, more tuning.
-This project suffers the extra build complexity because it's part of the prime directive.
+
+Not only is it complicated, the main build takes 30-ish minutes.  Why?
+* It's complicated because snailj follows a [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy, which is an essential ingredient for encouraging more load testing, more tuning.  This project suffers the extra build complexity because it's part of the prime directive.
+* The full build takes 30-ish minutes because 
+** several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
+** Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) to show realistic db performance successes and failures.
 So yes it's complicated, but this page should make it easier.
+Building a 700mb db and downloading large packages like jmeter, glowroot, others.
 
 # Build
 These steps generally do not require a deep understanding of the snail4j No Friction Deployment -- but they can certainly help you understand it.
 
 ## Full Build (takes 30-ish minutes)
-Why does this take 30-ish minutes? Building a 700mb db and downloading large packages like jmeter, glowroot, others.
 Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the Snail4j java agent.
 ```
 git clone https://github.com/eostermueller/snail4j
