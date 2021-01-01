@@ -34,9 +34,17 @@ cd snail4j/build
 chmod +x *.sh
 ./cleanAndBuild.sh
 ```
-The above instructions just produced a EBADPLATFORM error and I got around it by doing two things:
-* use this [workaround](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687)
-* ...and then proceeded with the Quick Build instructions below.
+
+As documented [here](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687), the above process will produce a EBADPLATFORM error.
+To get around this:
+```
+cd snail4j/frontend/src/main/web
+npm i -f
+cd snail4j/build
+./simpleBuild.sh
+```
+...and you'll need to repeat this "npm i -f" whenever you delete the node_modules folder....which I don't do very often.
+
 
 ## Source Tree -- Big Picture
 The instructions above will create the folder structure below.
