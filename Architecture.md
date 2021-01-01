@@ -9,6 +9,6 @@ When you launch with "java -jar mySnail4j.jar", the following install to the ".s
 * wiremock HTTP server that acts as a backend system.
 * monitoring from glowroot.org
 
+___
 
-![image](https://user-images.githubusercontent.com/175773/103445312-09217800-4c38-11eb-8106-e95993337841.png)
-
+![image](https://user-images.githubusercontent.com/175773/103445379-db88fe80-4c38-11eb-8513-271d8c500ada.png)
