@@ -1,6 +1,5 @@
-Welcome to the snail4j wiki!
 
-# Running Snail4j
+# Running the Performance Analysis Workbench (PAW)
 
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
