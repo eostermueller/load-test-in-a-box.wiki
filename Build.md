@@ -124,7 +124,7 @@ Quick Build D1 is for experimenting for yourself. <<<<<< THIS SECTION
 Quick Build D2 is for making a PR to add code that will be distributed with snail4j.
 
 #### Step 0
-[Follow these instructions](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) to launch snail4j.
+[Follow these instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
 #### Step 1
 Add code that you like to load test to the maven project here: %USERPROFILE%\.snail4j\sutApp
 
