@@ -1,4 +1,4 @@
-Once you've got the prerequisites and Snail4j uber jar is downloaded, the install will take less than 5 minutes. 
+Once you've got these prerequisites and the uber jar is downloaded, the install will take less than 5 minutes. 
 # Prerequisites
 
 * Hardware requirements:
