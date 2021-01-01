@@ -3,9 +3,9 @@
 
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
-If you want to build the Snail4j uber jar, keep reading :-)
+If you want to build the uber jar, keep reading :-)
 
-# Prerequisites to Build Snail4j
+# Prerequisites to Build Uber Jar
 
 * [git ](https://git-scm.com/downloads) / git must be in the path
 * java 8+ / java must be in the path
