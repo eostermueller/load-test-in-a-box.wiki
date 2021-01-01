@@ -4,7 +4,8 @@ Welcome to the snail4j wiki!
 
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
-If you want to build your own uber jar, keep reading :-)
+If you want to build the Snail4j ubar jar, keep reading :-)
+
 
 # Prerequisites to Build Snail4j
 
