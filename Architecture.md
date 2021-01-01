@@ -1,6 +1,6 @@
 Snail4j is a load-test-in-a-box.  
 
-It is distributed as a single Spring Boot uber jar file web app  that starts/stops the process in the load test.
+It is distributed as a single Spring Boot uber jar file web app  that starts/stops the processes in the load test.
  
 When you launch with "java -jar mySnail4j.jar", the following install to the ".snail4j" folder under your home folder ($HOME or %USERPROFILE%) (much like [Jenkins ](https://www.jenkins.io/) )
 * a load generator (jmeter)
