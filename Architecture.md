@@ -1,4 +1,4 @@
-Snail4j is a load-test-in-a-box.  
+Performance Analysis Workbench (PAW) is a load-test-in-a-box.  
 
 It is distributed as a single Spring Boot uber jar file web app  that starts/stops the processes in the load test.
  
