@@ -2,7 +2,7 @@ Welcome to the snail4j wiki!
 
 # Running Snail4j
 
-[The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) will show you the way!
+[The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
 If you want to build your own uber jar, keep reading :-)
 
