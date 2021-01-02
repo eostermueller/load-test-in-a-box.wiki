@@ -5,6 +5,7 @@ This page details conventions/approaches required to get your pr accepted.
 Have a look at [these enhancement requests](https://github.com/eostermueller/snail4j/labels/enhancement) -- the snail4j roadmap.
 # No Friction Distribution
 To reach the largest audience possible, please familiarize yourself with our [[No Friction Distribution Policy|No Friction Distribution]].
+We love pull requests, but they need to abide by the No Friction Distribution policy.
 # i18n - Internationalization of User Messages
 
 ## Java / Server Side
