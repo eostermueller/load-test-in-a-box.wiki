@@ -8,6 +8,7 @@ When you launch with "java -jar mySnail4j.jar", the following install to the ".s
 * an H2 database with a few million rows of data.
 * wiremock HTTP server that acts as a backend system.
 * monitoring from glowroot.org
+* a maven local repository for tighter control over dependencies, and a copy of maven itself.
 
 ___
 
