@@ -23,8 +23,6 @@ https://jmeter-plugins.org/wiki/ThroughputShapingTimer/
 
 https://jmeter-plugins.org/wiki/ConcurrencyThreadGroup/
 
-
-### Performance Experimentation
 ### Performance Education
 We'd like to enabled both self-paced and instructor-led performance education.
 Do your best performance experts learn by just reading books?  Or have that repeatedly been integral in diagnosing and massive production performance/stability issues?
