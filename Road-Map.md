@@ -66,7 +66,7 @@ https://github.com/vladmihalcea/high-performance-java-persistence
 
 Would like authors and others to wrap this code in some kind of a zipped package that coudld be run under PAW.
 
-### inter-cloud
+### Inter-cloud Performance Analysis
 
 Redeploying one component of your system to a different data center?
 Wouldn't it be great to use PAW to provide a quick picture of what performance should look like.
@@ -76,6 +76,44 @@ A-->B-->D-->F,G,H
 Would like PAW to be able to quickly reconfigure a test system like this to run some components in one data center, and some in the other data center.
 That functionality would be a great help to answer questions like this:
 How would performance be impacted if we relocated component D to a separate data center?
+For example, below are three different configurations being evaluated.
+Each could be encoded in a different Workload Key.
+The PAW would need to reconfigure itself with each key.
+For example, say C-->D communications was JDBC.
+In the first example, component C would point to a JDBC URL of D, that resided on DC_1.
+In the second example, that same JDBC URL would point to DC_2.
+....and PAW would make it trival to switch between workload keys to compare performance.
+
+
+| DC_1 | DC_2 |
+| ---- | ---- |
+|  A   |      |
+|  B   |      |
+|  C   |      |
+|  D   |      |
+|  E   |      |
+|  F   |      |
+|  G   |      |
+
+| DC_1 | DC_2 |
+| ---- | ---- |
+|  A   |      |
+|  B   |      |
+|  C   |      |
+|      |   D  |
+|  E   |      |
+|  F   |      |
+|  G   |      |
+
+| DC_1 | DC_2 |
+| ---- | ---- |
+|  A   |      |
+|  B   |      |
+|  C   |      |
+|      |   D  |
+|      |   E  |
+|      |   F  |
+|      |   G  |
 
 
 
