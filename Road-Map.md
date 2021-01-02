@@ -46,8 +46,10 @@ In parallel, run defects F,T,X,R and Z for 10 minutes
 ```
 ....etc
 
-### docker/openshift
+### Docker/OpenShift
 Monitoring containerized platforms is a complex task.
+The above "Sample Performance Defects for Assessing Monitoring Systems" functionality would need to support both Docker and OpenShift.
+When PAW applies load, it would need to point to a load balancer.
 
 ### Enhance Workload key to include Load parameters.
 Imagine creating some code with a sync block, then creating two workload keys that points to the exact same code.
