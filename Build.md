@@ -120,22 +120,24 @@ This is immensely helpful for experimenting with HTML layouts, .css, angular app
 
 ## Quick Build D1: System Under Test (SUT) / Just for Experimentation
 Wanna see your own code run in snail4j?  
-This section, Quick Build D1, is for experimenting for yourself.
 
 The next section, Quick Build D2, is for making a PR to add code that will be distributed with snail4j.
 
-#### Step 0
-[Follow these instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
-#### Step 1
-Add code that you like to load test to the maven project here: %USERPROFILE%\.snail4j\sutApp
+This section, Quick Build D1, is for experimenting for yourself.
 
+#### Step 1
+[Follow the quickstart instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
 #### Step 2
-Annotate your code with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
+Add code that you like to load test to the maven project here: %USERPROFILE%\.snail4j\sutApp (or $HOME/.snail/sutApp on linux)
 #### Step 3
-Browser to localhost:9876, restart the system under test by removing the check box, adding to back.
-TODO ADD SCREENSHOT
+Annotate the code added in the above step with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
+
+Feel free to compile it your self, but snail4j will attempt compile it before launching.
 #### Step 4
-Also, in the UI, put a check box next to the code you want to run.
+Browser to localhost:8675, restart the system under test by removing the check box, adding to back.
+TODO ADD SCREENSHOT
+#### Step 5
+Also, in the UI, put a check box next to the code/annotation you just added.
 TODO ADD SCREENSHOT
 ## Quick Build D2: System Under Test (SUT) / Contributing to Snail4j
 Wanna see your own code run in snail4j?  
@@ -153,11 +155,29 @@ Annotate your code with @Load like in [this example]((https://github.com/eosterm
 ```
 cd snail4j/build
 ./postInstallDepsRefresh.sh
+./simpleBuild.sh
 ```
 #### Step 4
+
+The above steps have helped you add sample perf defects/fixes and package them inside the uber jar.
+However, once you launch the uber jar, snail4j installation process that runs at uber jar startup will not install them.....until you first delete the previous/old code yourself.
+Here's how you do that:
+```
+rm -rf $HOME/.snail4j/sutApp              #linux/mac
+rmdir /q /s %USERPROFILE\.snail4j\sut     #Windows
+```
+
+
+#### Step 5
+launch the uber jar:
+```
+cd snail4j/build
+java -jar ..\backend\target\<name of uber jar file>
+```
+
 Browser to localhost:9876, restart the system under test by removing the check box, adding to back.
 TODO ADD SCREENSHOT
-#### Step 5
+#### Step 6
 Also, in the UI, put a check box next to the code you want to run.
 TODO ADD SCREENSHOT
 
