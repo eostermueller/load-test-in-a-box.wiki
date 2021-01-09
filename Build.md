@@ -120,8 +120,9 @@ This is immensely helpful for experimenting with HTML layouts, .css, angular app
 
 ## Quick Build D1: System Under Test (SUT) / Just for Experimentation
 Wanna see your own code run in snail4j?  
-Quick Build D1 is for experimenting for yourself. <<<<<< THIS SECTION
-Quick Build D2 is for making a PR to add code that will be distributed with snail4j.
+This section, Quick Build D1, is for experimenting for yourself.
+
+The next section, Quick Build D2, is for making a PR to add code that will be distributed with snail4j.
 
 #### Step 0
 [Follow these instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
@@ -138,9 +139,10 @@ Also, in the UI, put a check box next to the code you want to run.
 TODO ADD SCREENSHOT
 ## Quick Build D2: System Under Test (SUT) / Contributing to Snail4j
 Wanna see your own code run in snail4j?  
+
 Quick Build D1 is for experimenting for yourself. 
 
-Quick Build D2 is for making a PR to add code that will be distributed with snail4j.   <<<<<< THIS SECTION
+This section, Quick Build D2, is for making a PR to add code that will be distributed with snail4j.   
 
 #### Step 1
 Add code that you like to load test to the maven project here: tjp2 (see the Source Tree section above to find where tjp2 is).
