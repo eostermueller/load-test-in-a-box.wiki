@@ -202,7 +202,7 @@ The Workload API supports a REST API that
 * Display names of class/method of current running code.
 
 snail4j/workload/pom.xml builds a jar file and installs it to your default local Maven repository.
-The following steps make that jar file available to snail4j's copy of the Maven repository (yes it literally has its own copy, stored in %USERPROFILE%\.snail4j\repository).
+The following steps make that jar file available to snail4j's copy of the Maven repository. Yes this project literally has its own copy, stored in %USERPROFILE%\.snail4j\repository, or $HOME/.snail4j/repository on linux/mac.
 
 #### Step 1
 Make your code changes, JUnit tests, whatever.
