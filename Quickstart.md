@@ -9,7 +9,7 @@ Once you've got these prerequisites and the uber jar is downloaded, the install 
 * 1.5g of available disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc... into this folder: c:\Users\MyUser\\.snail4j
 
 # Download and Run
-[This youtube video](https://www.youtube.com/watch?v=poIGApaZ38c) shows how to launch (and shutdown) a snail4j load test.
+YouTube video coming soon!
 
 1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip)
 
