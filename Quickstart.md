@@ -13,7 +13,7 @@ YouTube video coming soon!
 
 1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip)
 
-1. Run 'java -jar snail4j-ALPHA-0.0.7.zip' .... and wait for this message:
+1. Run 'java -jar performanceAnalysisWorkbench_ALPHA-0.0.1.zip' .... and wait for this message:
 
     ```
          _______. __    __    ______   ______  _______     _______.     _______.
