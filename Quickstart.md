@@ -11,7 +11,7 @@ Once you've got these prerequisites and the uber jar is downloaded, the install 
 # Download and Run
 YouTube video coming soon!
 
-1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip)
+1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip) -- This is a large file -- 300mb
 
 1. Run 'java -jar performanceAnalysisWorkbench_ALPHA-0.0.1.zip' .... and wait for this message:
 
