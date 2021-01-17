@@ -1,14 +1,16 @@
-This page shows you how to download and run the Performance Analysis Workbench.
+This page shows you how to download and launch the Performance Analysis Workbench.
 
-Once you've got these prerequisites and the Java uber jar (a zip actually!) is downloaded, the install will take just a minute or so.
 # Prerequisites
+
+Make sure your machine meets these prerequisites:
 
 * Hardware requirements:
   * 8g RAM
   * At least 4 CPU cores, or 2 hyper-threaded cores.
 * MS-Windows or Mac. Linux probably works, but need people to test it.
-* Full Java JDK -- a JRE will not suffice.  1.8 or greater.
-* 1.5g of available disk space.  Snail4j will install its own 1m record database, load generator, monitoring infrastructure, maven, etc... into this folder: c:\Users\MyUser\\.snail4j
+* Full Java JDK -- a Java JRE will not suffice.  Need version 1.8 or greater.  Make sure the java executable in "in the path" [link](https://explainjava.com/java-path/).
+* 1.5g of available disk space.  When you launch the uber zip (see below), it will install these things: 1m record database, load generator, monitoring infrastructure, maven, etc... into this folder: %USERPROFILE%\.snail4j (Windows) or $HOME/.snail4j (Mac/Linux).
+
 
 # Download and Run
 YouTube video coming soon!
