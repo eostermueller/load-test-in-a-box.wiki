@@ -39,6 +39,8 @@ YouTube video coming soon!
 
 # Shutdown
 
+As you could guess, this workbench will eat up CPU/RAM on your workstation when running, so be sure to shut it down after using it.
+
 1. Make sure the SUT and load generator have both been stopped by removing the checkmarks.
 
 1. "Ctrl+C" in the cmd.exe window where you launched "java -jar ....."
