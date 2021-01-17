@@ -36,3 +36,9 @@ YouTube video coming soon!
 1. Open a separate browser tab to http://localhost:12675 to view performance metrics.
 
 1. [This wiki page](Startup-Troubleshooting) will help troubleshoot startup problems.
+
+# Shutdown
+
+1. Make sure the SUT and load generator have both been stopped by removing the checkmarks.
+
+1. "Ctrl+C" in the cmd.exe window where you launched "java -jar ....."
