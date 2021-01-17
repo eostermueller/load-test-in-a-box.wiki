@@ -1,4 +1,6 @@
-Once you've got these prerequisites and the uber jar is downloaded, the install will take less than 5 minutes. 
+This page shows you how to download and run the Performance Analysis Workbench.
+
+Once you've got these prerequisites and the Java uber jar (a zip actually!) is downloaded, the install will take just a minute or so.
 # Prerequisites
 
 * Hardware requirements:
