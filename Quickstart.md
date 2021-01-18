@@ -40,13 +40,13 @@ YouTube video coming very soon!
 
 1. Open a separate browser tab to http://localhost:12675 to view performance metrics. [This localhost link](http://localhost:12675/transaction/average?transaction-type=Web&last=180000) zooms into a nice 3-minute window.
 
-1. The SUT program is this: 
+1. Finding the PID of the process under load from JMeter.  Name of the process as it shows up in [jcmd](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jcmd.html): 
     ```
     com.github.eostermueller.tjp2.PerformanceSandboxApp
     ```
     To find its process id, try "jcmd | findstr Sandbox" on Windows or "jcmd | grep Sandbox" on mac/linux.
 
-   <img src="https://user-images.githubusercontent.com/175773/104939068-91f91d00-5975-11eb-8731-972b4198ec14.png" height="100" >
+   <img src="https://user-images.githubusercontent.com/175773/104939068-91f91d00-5975-11eb-8731-972b4198ec14.png" height="80" >
 
 
 
