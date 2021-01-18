@@ -30,7 +30,7 @@ YouTube video coming very soon!
     ```
 1. In your browser, navigate to http://localhost:8675 (tested on Chrome)
 
-1. Check both of these boxes to start the SUT(system under test) and load generator.  It will take a few seconds (but not more than 30) before they're both started.
+1. Check both of these boxes to start the SUT(system under test) and load generator.  It will take a few seconds (but not more than 30-ish) before they both start.
 
    <img src="https://user-images.githubusercontent.com/175773/104943899-0931af80-597c-11eb-8470-bc69b3c0aad4.png" height="200" >
 
