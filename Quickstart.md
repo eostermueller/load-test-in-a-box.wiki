@@ -37,9 +37,9 @@ YouTube video coming very soon!
 
    <img src="https://user-images.githubusercontent.com/175773/104926974-73d7f080-5966-11eb-88f3-5f1b01bfda03.png" height="400">
 
-1. Open a separate browser tab to http://localhost:12675 to view performance metrics.
+1. Open a separate browser tab to http://localhost:12675 to view performance metrics. [This localhost link](http://localhost:12675/transaction/average?transaction-type=Web&last=180000) zooms into a nice 3-minute window.
 
-1. [This wiki page](Startup-Troubleshooting) will help troubleshoot startup problems.
+1. [This wiki page](Startup-Troubleshooting) will help troubleshoot startup/shutdown problems.
 
 # Shutdown
 
