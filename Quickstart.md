@@ -1,4 +1,4 @@
-This page shows you how to download and launch the Performance Analysis Workbench.
+This page shows you how to download and launch the Performance Analysis Workbench.  The only Java load-test-in-a-box!
 
 # Prerequisites
 
