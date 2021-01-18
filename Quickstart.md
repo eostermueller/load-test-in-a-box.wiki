@@ -3,6 +3,8 @@ After the download completes, this should take about 5-10 minutes.
 
 Have a look at the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) wiki to see how this all works.
 # The Video
+Here's a video walkthru of this wiki page:
+
 [![Download and run](https://img.youtube.com/vi/zG2gbsr83gE/0.jpg)](https://www.youtube.com/watch?v=zG2gbsr83gE&feature=youtu.be "Download and run")
 
 # Prerequisites
