@@ -40,7 +40,7 @@ YouTube video coming very soon!
 
 1. Open a separate browser tab to http://localhost:12675 to view [glowroot.org](http://glowroot.org) performance metrics. [This localhost link](http://localhost:12675/transaction/average?transaction-type=Web&last=180000) shows just the most recent 3 minutes -- important because you'll want to see how performance changes as you select different code (above).
 
-1. Finding the PID of the process under load from JMeter.  Here is the name of the process as it shows up in [jcmd](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jcmd.html): 
+1. Finding the PID of the process under load from JMeter - very helpful for using tools that come with the JDK (jstack, jstat, jcmd etc...)  Here is the name of the process as it shows up in [jcmd](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jcmd.html): 
     ```
     com.github.eostermueller.tjp2.PerformanceSandboxApp
     ```
