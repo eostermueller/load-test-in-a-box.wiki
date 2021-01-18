@@ -2,6 +2,8 @@ This page shows you how to download and launch the Performance Analysis Workbenc
 After the download completes, this should take about 5-10 minutes.
 
 Have a look at the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) wiki to see how this all works.
+# The Video
+[![Download and run](https://img.youtube.com/vi/zG2gbsr83gE/0.jpg)](https://www.youtube.com/watch?v=zG2gbsr83gE&feature=youtu.be "Download and run")
 
 # Prerequisites
 
@@ -16,7 +18,6 @@ Make sure your machine meets these prerequisites:
 *  Make sure the java executable in "in the path" [link](https://explainjava.com/java-path/).  
 
 # Download and Run
-YouTube video coming very soon!
 
 1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip) -- This is a large file -- 300mb
 
