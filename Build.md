@@ -2,7 +2,7 @@
 # Running the Performance Analysis Workbench (PAwb)
 
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
-pa
+
 If you want to build the uber jar, keep reading :-)
 
 # Prerequisites to Build Uber Jar
