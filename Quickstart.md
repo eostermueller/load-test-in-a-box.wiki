@@ -31,11 +31,11 @@ YouTube video coming very soon!
 
 1. Start the SUT and load generator (check both boxes).
 
-   <img src="https://user-images.githubusercontent.com/175773/104926615-0330d400-5966-11eb-9afe-f5bf15972a73.png" height="300" >
+   <img src="https://user-images.githubusercontent.com/175773/104926615-0330d400-5966-11eb-9afe-f5bf15972a73.png" height="200" >
 
 1. Chose which code to apply load to. "Step 2: Choose Workload"
 
-   <img src="https://user-images.githubusercontent.com/175773/104926974-73d7f080-5966-11eb-88f3-5f1b01bfda03.png" height="300">
+   <img src="https://user-images.githubusercontent.com/175773/104926974-73d7f080-5966-11eb-88f3-5f1b01bfda03.png" height="400">
 
 1. Open a separate browser tab to http://localhost:12675 to view performance metrics.
 
