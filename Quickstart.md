@@ -8,10 +8,10 @@ Make sure your machine meets these prerequisites:
 * Hardware requirements:
   * 8g RAM
   * At least 4 CPU cores.
+  * 1.5g of available disk space.  When you launch the uber zip (see below), it will install these things: 1m record database, load generator, monitoring infrastructure, maven, etc... into this folder: %USERPROFILE%\\.snail4j (Windows) or $HOME/.snail4j (Mac/Linux).
 * MS-Windows or Mac. Linux probably works, but need people to test it.
-* Full Java JDK -- a Java JRE will not suffice.  Need version 1.8 or greater.  Make sure the java executable in "in the path" [link](https://explainjava.com/java-path/).  [This link](https://www.java.com/en/download/help/techinfo.html) details the diff between JDK and JRE.
-* 1.5g of available disk space.  When you launch the uber zip (see below), it will install these things: 1m record database, load generator, monitoring infrastructure, maven, etc... into this folder: %USERPROFILE%\\.snail4j (Windows) or $HOME/.snail4j (Mac/Linux).
-
+* Full Java JDK -- a Java JRE will not suffice.  Need version 1.8 or greater.   [Differences](https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre) between JDK and JRE.
+*  Make sure the java executable in "in the path" [link](https://explainjava.com/java-path/).  [This link](https://www.java.com/en/download/help/techinfo.html)
 
 # Download and Run
 YouTube video coming very soon!
