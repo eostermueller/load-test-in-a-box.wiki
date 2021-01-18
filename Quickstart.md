@@ -1,5 +1,5 @@
 This page shows you how to download and launch the Performance Analysis Workbench.  The only Java load-test-in-a-box!
-After your download completes, this should take about 5 minutes.
+After the download completes, this should take about 5 minutes.
 
 # Prerequisites
 
