@@ -13,11 +13,11 @@ Make sure your machine meets these prerequisites:
 
 
 # Download and Run
-YouTube video coming soon!
+YouTube video coming very soon!
 
 1. Download [performanceAnalysisWorkbench_ALPHA-0.0.1.zip](https://github.com/eostermueller/performanceAnalysisWorkbench/releases/download/ALPHA-0.0.1/performanceAnalysisWorkbench_ALPHA-0.0.1.zip) -- This is a large file -- 300mb
 
-1. Run 'java -jar performanceAnalysisWorkbench_ALPHA-0.0.1.zip' .... and wait for this message:
+1. Run 'java -jar performanceAnalysisWorkbench_ALPHA-0.0.1.zip' .... and wait for the SUCCESS message.  The first time you run on any machine, this takes a minute or so, much faster on subsequent starts.
 
     ```
          _______. __    __    ______   ______  _______     _______.     _______.
@@ -29,9 +29,11 @@ YouTube video coming soon!
     ```
 1. In your browser, navigate to http://localhost:8675 (tested on Chrome)
 
-1. Start the SUT and load generator (both check boxes).
+1. Start the SUT and load generator (check both boxes).
+  <img src="https://user-images.githubusercontent.com/175773/104926615-0330d400-5966-11eb-9afe-f5bf15972a73.png" height="24" width="48">
 
 1. Chose which code to apply load to. "Step 2: Choose Workload"
+  <img src="https://user-images.githubusercontent.com/175773/104926974-73d7f080-5966-11eb-88f3-5f1b01bfda03.png" height="24" width="48">
 
 1. Open a separate browser tab to http://localhost:12675 to view performance metrics.
 
