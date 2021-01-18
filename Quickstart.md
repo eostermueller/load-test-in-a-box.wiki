@@ -34,7 +34,7 @@ YouTube video coming very soon!
 
    <img src="https://user-images.githubusercontent.com/175773/104926615-0330d400-5966-11eb-9afe-f5bf15972a73.png" height="200" >
 
-1. Click "Step 2: Choose Workload" and chose which code to apply load to. Code in orange background (with check mark) is running.  Click [here](https://github.com/eostermueller/tjp2) for source code.  [Instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Run-Your-Own-Code) to run your own code. 
+1. Select the "Step 2: Choose Workload" tab.  Then chose which code to apply load to. Code in orange background (with check mark) is running.  Click [here](https://github.com/eostermueller/tjp2) for source code.  [Instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Run-Your-Own-Code) to run your own code. 
 
    <img src="https://user-images.githubusercontent.com/175773/104926974-73d7f080-5966-11eb-88f3-5f1b01bfda03.png" height="400">
 
