@@ -44,7 +44,7 @@ YouTube video coming very soon!
     ```
     com.github.eostermueller.tjp2.PerformanceSandboxApp
     ```
-    To find its process id, try "jcmd | findstr Sandbox" on Windows or "jcmd | grep Sandbox" on mac/linux.
+    To find its process id, open cmd.exe/terminal and try "jcmd | findstr Sandbox" on Windows or "jcmd | grep Sandbox" on mac/linux.
 
    <img src="https://user-images.githubusercontent.com/175773/104939068-91f91d00-5975-11eb-8731-972b4198ec14.png" height="80" >
 
