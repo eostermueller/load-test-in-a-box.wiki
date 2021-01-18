@@ -30,9 +30,9 @@ YouTube video coming very soon!
     ```
 1. In your browser, navigate to http://localhost:8675 (tested on Chrome)
 
-1. Check both of these boxes to start the SUT(system under test) and load generator.
+1. Check both of these boxes to start the SUT(system under test) and load generator.  It will take a few seconds (but not more than 30) before they're both started.
 
-   <img src="https://user-images.githubusercontent.com/175773/104926615-0330d400-5966-11eb-9afe-f5bf15972a73.png" height="200" >
+   <img src="https://user-images.githubusercontent.com/175773/104943899-0931af80-597c-11eb-8470-bc69b3c0aad4.png" height="200" >
 
 1. Select the "Step 2: Choose Workload" tab.  Then chose which code to apply load to. Code in orange background (with check mark) is running.  Click [here](https://github.com/eostermueller/tjp2) for source code.  [Instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Run-Your-Own-Code) to run your own code in the Workbench. 
 
