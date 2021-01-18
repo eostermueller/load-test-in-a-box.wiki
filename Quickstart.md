@@ -48,7 +48,7 @@ YouTube video coming very soon!
 
    <img src="https://user-images.githubusercontent.com/175773/104939068-91f91d00-5975-11eb-8731-972b4198ec14.png" height="80" >
 
-   Would love a PR this this enhancement [#57](../issues/57) to get the PID on the UI.
+   Would love a PR for this enhancement [#57](../issues/57) to display the PID on the UI.
 
 
 1. [This wiki page](Startup-Troubleshooting) will help troubleshoot startup/shutdown problems.
