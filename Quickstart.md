@@ -5,7 +5,7 @@ Have a look at the [architecture](https://github.com/eostermueller/performanceAn
 # The Video
 Right click on this image / open in separate tab for a video walkthru of this wiki page:
 
-[![Download and run](https://img.youtube.com/vi/zG2gbsr83gE/0.jpg)](https://www.youtube.com/watch?v=zG2gbsr83gE&feature=youtu.be "Download and run")
+[![Download and run](https://img.youtube.com/vi/M9iVsExuOmU/0.jpg)](https://youtu.be/M9iVsExuOmU "Download and run")
 
 # Prerequisites
 
