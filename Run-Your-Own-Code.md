@@ -2,7 +2,7 @@ The Performance Analysis Toolkit (PAW) comes with its own examples of great/horr
 But you can also compile/run your own code to get preconfigured monitoring, load generation and more.
 
 ### Step 1
-Start the PAW [using the Quickstart](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart).
+Start the workbench [using the Quickstart](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart).
 #### Step 2
 Add code that you like to load test to the maven project here: %USERPROFILE%\\.snail4j\\sutApp
 You could point your Java IDE to %USERPROFILE%\\.snail4j\\sutApp\pom.xml and import it, and add code. 
