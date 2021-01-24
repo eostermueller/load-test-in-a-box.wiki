@@ -8,13 +8,10 @@ When the workbench starts for the first time on your machine, it will copy a mav
 ```  
 %USERPROFILE%\.snail4j\sutApp  -- on linux, look for $HOME/.snail4j/sutApp
 ```
-Add code that you like to load test to this location.
-For example, have your favorite Java IDE import %USERPROFILE%\\.snail4j\\sutApp\pom.xml.
+To run your own code in the Workbench, import %USERPROFILE%\\.snail4j\\sutApp\pom.xml into your favorite IDE and code away.
 
 ### Step 3
-Annotate your code with @Load like in [this example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30).
-
-The dependency for this annotation is in %USERPROFILE%\\.snail4j\\sutApp\pom.xml.
+Annotate your code with the @Load annotation like in [this example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30).
 
 ### Step 4
 Browse to localhost:8675 and restart the system under test.  Do this by removing the SUT check box, adding to back.
