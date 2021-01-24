@@ -5,8 +5,8 @@ But you can also compile/run your own code to get preconfigured monitoring, load
 Start the workbench [using the Quickstart](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart).
 #### Step 2
 When the workbench starts for the first time on your machine, it will copy a maven/java project to this folder on your machine:
-```
-%USERPROFILE%\\.snail4j\\sutApp
+```  
+%USERPROFILE%\.snail4j\sutApp  -- on linux, look for $HOME/.snail4j/sutApp
 ```
 Add code that you like to load test to this location.
 For example, have your favorite Java IDE import %USERPROFILE%\\.snail4j\\sutApp\pom.xml.
