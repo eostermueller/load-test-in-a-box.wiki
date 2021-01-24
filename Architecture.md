@@ -1,8 +1,8 @@
-Performance Analysis Workbench (PAW) is a load-test-in-a-box.  
+Performance Analysis Workbench is a load-test-in-a-box.  
 
-It is distributed as a single Spring Boot uber jar file web app  that starts/stops the processes in the load test.
+It is distributed as a single Spring Boot uber jar (actually a .zip) file web app  that starts/stops the processes in the load test.
  
-When you launch with "java -jar mySnail4j.jar", the following install to the ".snail4j" folder under your home folder ($HOME or %USERPROFILE%) (much like [Jenkins ](https://www.jenkins.io/) )
+When you launch with "java -jar performanceAnalysisWorkbench.zip", the following install to the ".snail4j" folder under your home folder ($HOME or %USERPROFILE%) (much like [Jenkins ](https://www.jenkins.io/) )
 * a load generator (jmeter)
 * a sample spring boot application, 
 * an H2 database with a few million rows of data.
