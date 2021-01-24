@@ -6,9 +6,9 @@ Start the workbench [using the Quickstart](https://github.com/eostermueller/perf
 ### Step 2
 When the workbench starts for the first time on your machine, it will copy a maven/java project to this folder on your machine:
 ```  
-%USERPROFILE%\.snail4j\sutApp  -- on linux, look for $HOME/.snail4j/sutApp
+%USERPROFILE%\.snail4j\sutApp\pom.xml  -- on linux, look for $HOME/.snail4j/sutApp/pom.xml
 ```
-To run your own code in the Workbench, import %USERPROFILE%\\.snail4j\\sutApp\pom.xml into your favorite IDE and code away.
+To run your own code in the Workbench, import this pom.xml into your favorite IDE and code away.
 
 ### Step 3
 Annotate your code with the @Load annotation like in [this example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30).
