@@ -10,7 +10,7 @@ If you want to build the uber jar, keep reading :-)
 * java 8+ / java must be in the path
 * [Maven](http://maven.apache.org/) / mvn must be in the path
 * [node](https://nodejs.org) / npm and node must be in the path
-* Angular 9 / ng must be in the path  (not sure if this is req'd: `npm install -g @angular/cli` )
+* Angular 11 / ng must be in the path  (not sure if this is req'd: `npm install -g @angular/cli` )
 * To build on windows, install [msys2](https://www.msys2.org/) -- this is because the [build scripts](https://github.com/eostermueller/performanceAnalysisWorkbench/tree/master/build) are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
 
 # Why so complicated?
