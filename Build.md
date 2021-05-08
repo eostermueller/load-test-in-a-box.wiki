@@ -78,7 +78,17 @@ cd snail4j/build
 ```
 ...and the output is the Spring Boot uber jar file in snail4j/backend/target/
 Launch it with "java -jar myUber.jar" and then navigate to http://localhost:8675 to see the Snail4j UI.
- 
+## Quick Debug A: Debug a built uber jar 
+Once you've built an uber jar, you can debug it.  It's very uncool, but I use Eclipse.
+
+Go to Run / Debug Configurations and create a new configuration for a "Remote Java Application", listening on port 8000 (the default).
+
+Launch the jar like this:
+```
+java -Xdebug -Xrunjdwp:transport=dt_socket,address=8000,server=y,suspend=y -jar snail4j/backend/target/lookForUberJarName.jar
+```
+...and then launch the Eclipse configuration created above.
+
 ## Quick Build B: Angular UI Code
 Approximate build time:  10-ish seconds.
 
