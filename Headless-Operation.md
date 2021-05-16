@@ -22,5 +22,5 @@ Here's how to stop the load generator and the SUT:
 ```
 wget http://localhost:8675/snail4j/stopSut
 sleep 60
-http://localhost:8675/snail4j/stopLg
+wget http://localhost:8675/snail4j/stopLg
 ```
