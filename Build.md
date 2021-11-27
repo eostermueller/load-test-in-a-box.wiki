@@ -17,12 +17,12 @@ If you want to build the uber jar, keep reading :-)
 Why is the build so complicated, requiring lots of doc (this page) to explain?
 
 Not only is it complicated, the main build takes 30-ish minutes.  Why?
-* It's complicated because snailj follows a [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy, which is an essential ingredient for encouraging more load testing, more tuning.  This project suffers the extra build complexity because it's part of the prime directive.
+* It's complicated because snailj was designed to operate without internet access.  See the [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy which encourages wider distribution.
 * The full build takes 30-ish minutes because 
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
 
-So yes it's complicated, but this page should make it easier.  Also, have a look at the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture).
+So yes it's complicated, but this page should make it easier.  Also, understanding the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) helps understand what pieces are built and packaged.
 
 # Build
 These steps generally do not require a deep understanding of the snail4j No Friction Deployment -- but they can certainly help you understand it.
