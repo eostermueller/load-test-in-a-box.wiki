@@ -238,3 +238,13 @@ rm -rf ~/.snail4j/repository
 Re-run Quick Build A
 
 **NOTES on WHY**:  Step 2 also runs "Quick Build A", so why do it again?  Quick Build A packages the "maven repo zip" into the executable jar file.
+#### Step 6 / Optional
+Verify that the maven repo zip explodes to the file system upon launching the executable jar.
+
+```
+#### INFO:  Number if install issues: 0
+2022-06-12 11:12:12.882  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : About to unzip [repository.zip] from [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar] to [C:\Users\eoste\.snail4j\repository.zip]
+2022-06-12 11:12:12.883  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Does criteria [repository.zip] match any of these entries in zip file [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar]?
+2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : does [C:\Users\eoste\.snail4j\repository.zip] exist? [true]
+2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Unzipping file [C:\Users\eoste\.snail4j\repository.zip] to [C:\Users\eoste\.snail4j]
+```
