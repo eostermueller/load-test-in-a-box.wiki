@@ -219,9 +219,13 @@ Make your code changes, JUnit tests, whatever.
 To make sure your code compiles and JUnit tests runs, run Quick Build A
 If your IDE compile works, and you shamelessly don't care about Junit test, then you can skip this.
 #### Step 3
+Once you've deployed your changes to the workload jar file, the "maven repo zip" needs to be created with your changes.
 cd snail4j/build
 ./packageMavenRepo.sh
 #### Step 4
+The maven repo comes packed in the executeable jar, but must be on the file system to be used.
+Delete the exploded and out of date version (b/c you've made workload changes, right?) version of the local maven repo.
+
 Windows:
 ```
 rmdir /q /s %USERPROFILE%\.snail4j\repository
@@ -232,3 +236,4 @@ rm -rf ~/.snail4j/repository
 ```
 #### Step 5
 Re-run Quick Build A
+NOTES on WHY:  Step 2 also runs "Quick Build A", so why do it again?  Quick Build A packages the "maven repo zip" into the executable jar file.
