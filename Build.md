@@ -236,4 +236,5 @@ rm -rf ~/.snail4j/repository
 ```
 #### Step 5
 Re-run Quick Build A
-NOTES on WHY:  Step 2 also runs "Quick Build A", so why do it again?  Quick Build A packages the "maven repo zip" into the executable jar file.
+
+**NOTES on WHY**:  Step 2 also runs "Quick Build A", so why do it again?  Quick Build A packages the "maven repo zip" into the executable jar file.
