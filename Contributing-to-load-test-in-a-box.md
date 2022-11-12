@@ -3,7 +3,7 @@ Creating a new github repo for load-test-in-a-box?
 Names for repos should be broken down into at least two parts separated by an underscore.
 
 The first part is the project name 'load-test-in-a-box'
-The second part is the architectural purpose.  Examples:  sut (for system under test), agent, h2-plugin, etc...
+The second part is the architectural purpose.  Examples:  sut (for system under test), agent, m2-plugin, etc...
 An optional third part is a disambiguator, for multiple components that fit the same purpose.
 
 Examples:
