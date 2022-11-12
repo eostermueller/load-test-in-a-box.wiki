@@ -3,6 +3,30 @@ This page details conventions/approaches required to get your pr accepted.
 [Build instructions are here.](https://github.com/eostermueller/snail4j/wiki/Build)
 
 Have a look at [these enhancement requests](https://github.com/eostermueller/snail4j/labels/enhancement) -- the snail4j roadmap.
+
+# Github Repo Naming Conventions
+Creating a new github repo for load-test-in-a-box?
+Names for repos should be broken down into at least two parts separated by an underscore.
+
+The first part is the project name 'load-test-in-a-box'
+The second part is the architectural purpose.  Examples:  sut (for system under test), agent, m2-plugin, etc...
+An optional third part is a disambiguator, for multiple components that fit the same purpose.
+
+Examples:
+```
+Two parts: 
+load-test-in-a-box_agent
+
+Three parts: 
+load-test-in-a-box_sut_my-sample
+load-test-in-a-box_sut_your-sample
+load-test-in-a-box_m2-plugin_h2
+
+```
+Inspired by [github semantic naming conventions](https://moduscreate.com/blog/github-semantic-naming/) 
+
+
+
 # No Friction Distribution
 To reach the largest audience possible, please familiarize yourself with our [[No Friction Distribution Policy|No Friction Distribution]].
 We love pull requests, but they need to abide by the No Friction Distribution policy.
