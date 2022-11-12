@@ -7,13 +7,11 @@ The second part is the architectural purpose.  Examples:  sut (for system under 
 An optional third part is a disambiguator, for multiple components that fit the same purpose.
 
 Examples:
-`
-Two parts: 
+`Two parts: 
 load-test-in-a-box_agent
 
 Three parts: 
 load-test-in-a-box_sut_my-sample
-load-test-in-a-box_sut_your-sample
-`
+load-test-in-a-box_sut_your-sample`
 Inspired by [github semantic naming conventions](https://moduscreate.com/blog/github-semantic-naming/) 
 
