@@ -14,6 +14,8 @@ load-test-in-a-box_agent
 Three parts: 
 load-test-in-a-box_sut_my-sample
 load-test-in-a-box_sut_your-sample
+load-test-in-a-box_m2-plugin_h2
+
 ```
 Inspired by [github semantic naming conventions](https://moduscreate.com/blog/github-semantic-naming/) 
 
