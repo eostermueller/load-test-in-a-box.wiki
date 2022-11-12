@@ -30,7 +30,7 @@ These steps generally do not require a deep understanding of the snail4j No Fric
 ## Full Build (takes 30-ish minutes)
 Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the Snail4j java agent.
 ```
-git clone https://github.com/eostermueller/snail4j
+git clone https://github.com/eostermueller/load-test-in-a-box_agent.git
 cd snail4j/build
 chmod +x *.sh
 ./cleanAndBuild.sh
