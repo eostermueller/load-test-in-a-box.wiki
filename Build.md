@@ -1,10 +1,10 @@
 
-# Running the Performance Analysis Workbench
+# Running the load-test-in-a-box
 [The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
 If you want to build the uber jar, keep reading :-)
 
-# Prerequisites to Build Uber Jar
+# Prerequisites to Build load-test-in-a-box Uber Jar
 
 * [git ](https://git-scm.com/downloads) / git must be in the path
 * java 8+ / java must be in the path
