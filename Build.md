@@ -52,7 +52,7 @@ The instructions above will create the folder structure below.
 I've labeled A,B,C,D on the spots where most development will happen.
 If you want (and you do) to avoid repeatedly executing the 30 minute build process mentioned above, look for the A,B,C and D "quick build" instructions below.
 ```
-     ├───snail4j
+     ├───load-test-in-a-box_agent
   A  │   ├───backend → The “agent”.  REST api for launching SUT, H2, Wiremock
      │   ├───build → I use these bash scripts every day from MSWindows MSYS2 bash shell.
   B  │   ├───frontend → Angular 9 source code for UI
@@ -60,8 +60,8 @@ If you want (and you do) to avoid repeatedly executing the 30 minute build proce
      │   ├───processManager → maven configuration for launching SUT, H2, Wiremock
      │   ├───wiremock → configuration for defining rq/rs to HTTP mock server.
   C  │   └───workload → REST api use to instantaneously alter the running workload.
-  D  └───tjp2 → java performance defects/fixes, aka the workload.
-     ├───h2_maven_plugin → A launcher for more recent version of H2
+  D  └───load-test-in-a-box_sut_sample → java performance defects/fixes, aka the workload.
+     ├───load-test-in-a-box_m2-plugin_h2 → A launcher for more recent version of H2
      ├───javaPerformanceTroubleshooting → Build/population of 700mb H2 db.
 
 ```
