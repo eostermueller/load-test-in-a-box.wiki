@@ -1,6 +1,6 @@
 
 # Running the load-test-in-a-box
-[The quickstart](https://github.com/eostermueller/snail4j/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
+[The quickstart](https://github.com/eostermueller/load-test-in-a-box/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
 If you want to build the uber jar, keep reading :-)
 
@@ -30,8 +30,8 @@ These steps generally do not require a deep understanding of the snail4j No Fric
 ## Full Build (takes 30-ish minutes)
 Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the Snail4j java agent.
 ```
-git clone https://github.com/eostermueller/load-test-in-a-box_agent.git
-cd load-test-in-a-box_agent/build
+git clone https://github.com/eostermueller/load-test-in-a-box.git
+cd load-test-in-a-box/build
 chmod +x *.sh
 ./cleanAndBuild.sh
 ```
@@ -52,7 +52,7 @@ The instructions above will create the folder structure below.
 I've labeled A,B,C,D on the spots where most development will happen.
 If you want (and you do) to avoid repeatedly executing the 30 minute build process mentioned above, look for the A,B,C and D "quick build" instructions below.
 ```
-     ├───load-test-in-a-box_agent
+     ├───load-test-in-a-box
   A  │   ├───backend → The “agent”.  REST api for launching SUT, H2, Wiremock
      │   ├───build → I use these bash scripts every day from MSWindows MSYS2 bash shell.
   B  │   ├───frontend → Angular 9 source code for UI
