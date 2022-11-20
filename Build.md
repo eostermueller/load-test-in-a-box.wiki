@@ -1,6 +1,6 @@
 
 # Running the load-test-in-a-box
-[The quickstart](https://github.com/eostermueller/load-test-in-a-box/wiki/Snail4j-Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
+[The quickstart](https://github.com/eostermueller/load-test-in-a-box/wiki/Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
 
 If you want to build the uber jar, keep reading :-)
 
