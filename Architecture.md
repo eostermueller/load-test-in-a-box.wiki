@@ -12,4 +12,4 @@ When you launch with "java -jar performanceAnalysisWorkbench.zip", the following
 
 ___
 
-![image](https://user-images.githubusercontent.com/175773/103445379-db88fe80-4c38-11eb-8513-271d8c500ada.png)
+![load-test-in-a-box architecture](https://user-images.githubusercontent.com/175773/204170426-54f26911-f35b-49db-9dcb-8f6183dfe8c9.jpg)
