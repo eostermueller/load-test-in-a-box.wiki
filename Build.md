@@ -137,7 +137,7 @@ This section, Quick Build D1, is for experimenting for yourself.
 #### Step 1
 [Follow the quickstart instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
 #### Step 2
-Add code that you like to load test to the maven project here: %USERPROFILE%\.snail4j\sutApp (or $HOME/.snail/sutApp on linux)
+Add code that you like to load test to the maven project here: %USERPROFILE%\.load-test-in-a-box\sutApp (or $HOME/.load-test-in-a-box/sutApp on linux)
 #### Step 3
 Annotate the code added in the above step with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
 
@@ -172,8 +172,8 @@ The above steps have helped you add sample perf defects/fixes and package them i
 However, once you launch the uber jar, snail4j installation process that runs at uber jar startup will not install them.....until you first delete the previous/old code yourself.
 Here's how you do that:
 ```
-rm -rf $HOME/.snail4j/sutApp              #linux/mac
-rmdir /q /s %USERPROFILE\.snail4j\sut     #Windows
+rm -rf $HOME/.load-test-in-a-box/sutApp              #linux/mac
+rmdir /q /s %USERPROFILE\.load-test-in-a-box\sut     #Windows
 ```
 
 
@@ -211,7 +211,7 @@ The Workload API supports a REST API that
 * Display names of class/method of current running code.
 
 snail4j/workload/pom.xml builds a jar file and installs it to your default local Maven repository.
-The following steps make that jar file available to snail4j's copy of the Maven repository. Yes this project literally has its own copy, stored in %USERPROFILE%\.snail4j\repository, or $HOME/.snail4j/repository on linux/mac.
+The following steps make that jar file available to snail4j's copy of the Maven repository. Yes this project literally has its own copy, stored in %USERPROFILE%\.load-test-in-a-box\repository, or $HOME/.load-test-in-a-box/repository on linux/mac.
 
 #### Step 1
 Make your code changes, JUnit tests, whatever.
@@ -228,11 +228,11 @@ Delete the exploded and out of date version (b/c you've made workload changes, r
 
 Windows:
 ```
-rmdir /q /s %USERPROFILE%\.snail4j\repository
+rmdir /q /s %USERPROFILE%\.load-test-in-a-box\repository
 ```
 Bash:
 ```
-rm -rf ~/.snail4j/repository
+rm -rf ~/.load-test-in-a-box/repository
 ```
 #### Step 5
 Re-run Quick Build A
@@ -243,8 +243,8 @@ Verify that the maven repo zip explodes to the file system upon launching the ex
 
 ```
 #### INFO:  Number if install issues: 0
-2022-06-12 11:12:12.882  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : About to unzip [repository.zip] from [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar] to [C:\Users\eoste\.snail4j\repository.zip]
+2022-06-12 11:12:12.882  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : About to unzip [repository.zip] from [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar] to [C:\Users\eoste\.load-test-in-a-box\repository.zip]
 2022-06-12 11:12:12.883  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Does criteria [repository.zip] match any of these entries in zip file [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar]?
-2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : does [C:\Users\eoste\.snail4j\repository.zip] exist? [true]
-2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Unzipping file [C:\Users\eoste\.snail4j\repository.zip] to [C:\Users\eoste\.snail4j]
+2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : does [C:\Users\eoste\.load-test-in-a-box\repository.zip] exist? [true]
+2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Unzipping file [C:\Users\eoste\.load-test-in-a-box\repository.zip] to [C:\Users\eoste\.snail4j]
 ```
