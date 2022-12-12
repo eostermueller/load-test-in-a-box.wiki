@@ -11,13 +11,13 @@ If you want to build the uber jar, keep reading :-)
 * [Maven](http://maven.apache.org/) / mvn must be in the path
 * [node](https://nodejs.org) / npm and node must be in the path
 * Angular 11 / ng must be in the path  (not sure if this is req'd: `npm install -g @angular/cli` )
-* To build on windows, install [msys2](https://www.msys2.org/) -- this is because the [build scripts](https://github.com/eostermueller/performanceAnalysisWorkbench/tree/master/build) are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/snail4j/issues/23) )
+* To build on windows, install [msys2](https://www.msys2.org/) -- this is because the [build scripts](https://github.com/eostermueller/performanceAnalysisWorkbench/tree/master/build) are in bash. (got time to port these scripts to apache ANT? [link](https://github.com/eostermueller/load-test-in-a-box/issues/23) )
 
 # Why so complicated?
 Why is the build so complicated, requiring lots of doc (this page) to explain?
 
 Not only is it complicated, the main build takes 30-ish minutes.  Why?
-* It's complicated because snailj was designed to operate without internet access.  See the [No Friction Distribution](https://github.com/eostermueller/snail4j/wiki/No-Friction-Distribution) policy which encourages wider distribution.
+* It's complicated because snailj was designed to operate without internet access.  See the [No Friction Distribution](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution) policy which encourages wider distribution.
 * The full build takes 30-ish minutes because 
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
@@ -25,10 +25,10 @@ Not only is it complicated, the main build takes 30-ish minutes.  Why?
 So yes it's complicated, but this page should make it easier.  Also, understanding the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) helps understand what pieces are built and packaged.
 
 # Build
-These steps generally do not require a deep understanding of the snail4j No Friction Deployment -- but they can certainly help you understand it.
+These steps generally do not require a deep understanding of the load-test-in-a-box No Friction Deployment -- but they can certainly help you understand it.
 
 ## Full Build (takes 30-ish minutes)
-Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the Snail4j java agent.
+Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the load-test-in-a-box java agent.
 ```
 git clone https://github.com/eostermueller/load-test-in-a-box.git
 cd load-test-in-a-box/build
@@ -36,12 +36,12 @@ chmod +x *.sh
 ./cleanAndBuild.sh
 ```
 
-As documented [here](https://github.com/eostermueller/snail4j/issues/12#issuecomment-557909687), the above process will produce a EBADPLATFORM error.
+As documented [here](https://github.com/eostermueller/load-test-in-a-box/issues/12#issuecomment-557909687), the above process will produce a EBADPLATFORM error.
 To get around this:
 ```
-cd snail4j/frontend/src/main/web
+cd load-test-in-a-box/frontend/src/main/web
 npm i -f
-cd snail4j/build
+cd load-test-in-a-box/build
 ./simpleBuild.sh
 ```
 ...and you'll need to repeat this "npm i -f" whenever you delete the node_modules folder....which I don't do very often.
@@ -69,15 +69,15 @@ If you want (and you do) to avoid repeatedly executing the 30 minute build proce
 # Quick Build - Introduction
 All these Quick Build sections, with the exception of Quick Build D1, requires that you do the full 30 minute build above FIRST FIRST FIRST.
 
-## Quick Build A - Build the Snail4j Java code.
+## Quick Build A - Build the load-test-in-a-box Java code.
 Approximate build time:  60-ish seconds.
 To launch a Quick Build A:
 ```
-cd snail4j/build
+cd load-test-in-a-box/build
 ./simpleBuild.sh
 ```
-...and the output is the Spring Boot uber jar file in snail4j/backend/target/
-Launch it with "java -jar myUber.jar" and then navigate to http://localhost:8675 to see the Snail4j UI.
+...and the output is the Spring Boot uber jar file in load-test-in-a-box/backend/target/
+Launch it with "java -jar myUber.jar" and then navigate to http://localhost:8675 to see the load-test-in-a-box browser UI.
 ## Quick Debug A: Debug a built uber jar 
 Once you've built an uber jar, you can debug it.  It's very uncool, but I use Eclipse.
 
@@ -85,7 +85,7 @@ Go to Run / Debug Configurations and create a new configuration for a "Remote Ja
 
 Launch the jar like this:
 ```
-java -Xdebug -Xrunjdwp:transport=dt_socket,address=8000,server=y,suspend=y -jar snail4j/backend/target/lookForUberJarName.jar
+java -Xdebug -Xrunjdwp:transport=dt_socket,address=8000,server=y,suspend=y -jar load-test-in-a-box/backend/target/lookForUberJarName.jar
 ```
 ...and then launch the Eclipse configuration created above.
 
@@ -98,22 +98,22 @@ To save your soul from imminent death, read on for details.
 You can use any editor you want for TypeScript/Angular/HTML changes, but I use MS visual code.  https://code.visualstudio.com/
 I launch the UI like this:
 ```
-cd snail4j/frontend/src/main/web
+cd load-test-in-a-box/frontend/src/main/web
 code .
 ```
 Now, meet Angular's --liveReload parameter that will save your soul.
-Just save changes to your UI files (most things downstream from snail4j/frontend), and the build will auto-compiles/deploy all client changes, but read read on for one key caveat.
+Just save changes to your UI files (most things downstream from load-test-in-a-box/frontend), and the build will auto-compiles/deploy all client changes, but read read on for one key caveat.
 
 The tasty magic inside ./frontend/src/main/web/proxy.conf.json makes this possible, which was shamelessly stolenFrom [here](https://stackoverflow.com/a/51750684/2377579).
 
 #### Step 1: Start the backend spring boot (defaults to port 8679)
 ```
-cd snail4j\build
+cd load-test-in-a-box\build
 java -jar ..\backend\target\backend-0.0.2-SNAPSHOT.jar
 ```
-#### Step 2: Start the Angular UI in "--liveReload" mode.  Live changes to the angular project (snail4j/frontend/*) will be automatically rendered.
+#### Step 2: Start the Angular UI in "--liveReload" mode.  Live changes to the angular project (load-test-in-a-box/frontend/*) will be automatically rendered.
 ```
-cd snail4j/frontend/src/main/web
+cd load-test-in-a-box/frontend/src/main/web
 npm start
 ```
 #### Step 3: Launch Browser to localhost:4200 instead of localhost:8675
@@ -128,32 +128,32 @@ If you make and save another code change in your ts/html editor, ng will automat
 This is immensely helpful for experimenting with HTML layouts, .css, angular approaches, whatever.
 
 ## Quick Build D1: System Under Test (SUT) / Just for Experimentation
-Wanna see your own code run in snail4j?  
+Wanna see your own code run in load-test-in-a-box?  
 
-The next section, Quick Build D2, is for making a PR to add code that will be distributed with snail4j.
+The next section, Quick Build D2, is for making a PR to add code that will be distributed with load-test-in-a-box.
 
 This section, Quick Build D1, is for experimenting for yourself.
 
 #### Step 1
-[Follow the quickstart instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch snail4j.
+[Follow the quickstart instructions](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Quickstart) to launch load-test-in-a-box.
 #### Step 2
 Add code that you like to load test to the maven project here: %USERPROFILE%\.load-test-in-a-box\sutApp (or $HOME/.load-test-in-a-box/sutApp on linux)
 #### Step 3
 Annotate the code added in the above step with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
 
-Feel free to compile it your self, but snail4j will attempt compile it before launching.
+Feel free to compile it your self, but load-test-in-a-box will attempt compile it before launching.
 #### Step 4
 Browser to localhost:8675, restart the system under test by removing the check box, adding to back.
 TODO ADD SCREENSHOT
 #### Step 5
 Also, in the UI, put a check box next to the code/annotation you just added.
 TODO ADD SCREENSHOT
-## Quick Build D2: System Under Test (SUT) / Contributing to Snail4j
-Wanna see your own code run in snail4j?  
+## Quick Build D2: System Under Test (SUT) / Contributing to load-test-in-a-box
+Wanna see your own code run in load-test-in-a-box?  
 
 Quick Build D1 is for experimenting for yourself. 
 
-This section, Quick Build D2, is for making a PR to add code that will be distributed with snail4j.   
+This section, Quick Build D2, is for making a PR to add code that will be distributed with load-test-in-a-box.   
 
 #### Step 1
 Add code that you like to load test to the maven project here: tjp2 (see the Source Tree section above to find where tjp2 is).
@@ -162,14 +162,14 @@ Add code that you like to load test to the maven project here: tjp2 (see the Sou
 Annotate your code with @Load like in [this example]((https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30))
 #### Step 3
 ```
-cd snail4j/build
+cd load-test-in-a-box/build
 ./postInstallDepsRefresh.sh
 ./simpleBuild.sh
 ```
 #### Step 4
 
 The above steps have helped you add sample perf defects/fixes and package them inside the uber jar.
-However, once you launch the uber jar, snail4j installation process that runs at uber jar startup will not install them.....until you first delete the previous/old code yourself.
+However, once you launch the uber jar, load-test-in-a-box installation process that runs at uber jar startup will not install them.....until you first delete the previous/old code yourself.
 Here's how you do that:
 ```
 rm -rf $HOME/.load-test-in-a-box/sutApp              #linux/mac
@@ -180,7 +180,7 @@ rmdir /q /s %USERPROFILE\.load-test-in-a-box\sut     #Windows
 #### Step 5
 launch the uber jar:
 ```
-cd snail4j/build
+cd load-test-in-a-box/build
 java -jar ..\backend\target\<name of uber jar file>
 ```
 
@@ -200,18 +200,18 @@ TODO ADD SCREENSHOT
 ## Quick Build C: The Workload Java API
 Workload API source code is here:
 ```
-snail4j/workload
+load-test-in-a-box/workload
 ```
 WARNING:  NOT following these instructions has caused me hours/perhaps days of murky problems and confusion.
 
 The Workload API supports a REST API that
-* Uses [this API](https://github.com/classgraph/classgraph) to discover all code annotated with the [@Load annotation](https://github.com/eostermueller/snail4j/blob/master/workload/src/main/java/com/github/eostermueller/snail4j/workload/annotations/Load.java).  [Here is an example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30) of some code annotated like this.
+* Uses [this API](https://github.com/classgraph/classgraph) to discover all code annotated with the [@Load annotation](https://github.com/eostermueller/load-test-in-a-box/blob/master/workload/src/main/java/com/github/eostermueller/snail4j/workload/annotations/Load.java).  [Here is an example](https://github.com/eostermueller/tjp2/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30) of some code annotated like this.
 * displays list for the end user of code to run.
 * Allows end user to instantaneously change which code is running, so performance differences can more easily be compared, as in "that code was slow, this is fast"
 * Display names of class/method of current running code.
 
-snail4j/workload/pom.xml builds a jar file and installs it to your default local Maven repository.
-The following steps make that jar file available to snail4j's copy of the Maven repository. Yes this project literally has its own copy, stored in %USERPROFILE%\.load-test-in-a-box\repository, or $HOME/.load-test-in-a-box/repository on linux/mac.
+load-test-in-a-box/workload/pom.xml builds a jar file and installs it to your default local Maven repository.
+The following steps make that jar file available to load-test-in-a-box's copy of the Maven repository. Yes this project literally has its own copy, stored in %USERPROFILE%\.load-test-in-a-box\repository, or $HOME/.load-test-in-a-box/repository on linux/mac.
 
 #### Step 1
 Make your code changes, JUnit tests, whatever.
@@ -220,7 +220,7 @@ To make sure your code compiles and JUnit tests runs, run Quick Build A
 If your IDE compile works, and you shamelessly don't care about Junit test, then you can skip this.
 #### Step 3
 Once you've deployed your changes to the workload jar file, the "maven repo zip" needs to be created with your changes.
-cd snail4j/build
+cd load-test-in-a-box/build
 ./packageMavenRepo.sh
 #### Step 4
 The maven repo comes packed in the executeable jar, but must be on the file system to be used.
@@ -243,8 +243,8 @@ Verify that the maven repo zip explodes to the file system upon launching the ex
 
 ```
 #### INFO:  Number if install issues: 0
-2022-06-12 11:12:12.882  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : About to unzip [repository.zip] from [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar] to [C:\Users\eoste\.load-test-in-a-box\repository.zip]
-2022-06-12 11:12:12.883  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Does criteria [repository.zip] match any of these entries in zip file [/C:/Users/eoste/Documents/src/s4j_2020-040-30/snail4j/backend/target/backend-0.0.2-SNAPSHOT.jar]?
+2022-06-12 11:12:12.882  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : About to unzip [repository.zip] from [/C:/Users/eoste/Documents/src/s4j_2020-040-30/load-test-in-a-box/backend/target/backend-0.0.2-SNAPSHOT.jar] to [C:\Users\eoste\.load-test-in-a-box\repository.zip]
+2022-06-12 11:12:12.883  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Does criteria [repository.zip] match any of these entries in zip file [/C:/Users/eoste/Documents/src/s4j_2020-040-30/load-test-in-a-box/backend/target/backend-0.0.2-SNAPSHOT.jar]?
 2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.g.e.snail4j.Snail4jInstaller           : does [C:\Users\eoste\.load-test-in-a-box\repository.zip] exist? [true]
 2022-06-12 11:12:13.869  INFO 26500 --- [           main] c.github.eostermueller.snail4j.PathUtil  : Unzipping file [C:\Users\eoste\.load-test-in-a-box\repository.zip] to [C:\Users\eoste\.snail4j]
 ```
