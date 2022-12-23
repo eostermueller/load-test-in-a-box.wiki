@@ -35,16 +35,16 @@ cd load-test-in-a-box/build
 chmod +x *.sh
 ./cleanAndBuild.sh
 ```
-
-As documented [here](https://github.com/eostermueller/load-test-in-a-box/issues/12#issuecomment-557909687), the above process will produce a EBADPLATFORM error.
-To get around this:
-```
-cd load-test-in-a-box/frontend/src/main/web
-npm i -f
-cd load-test-in-a-box/build
-./simpleBuild.sh
-```
-...and you'll need to repeat this "npm i -f" whenever you delete the node_modules folder....which I don't do very often.
+At this point, the load-test-in-a-box.jar will get created but it's not ready it -- only compile-time jar dependencies will be packaged.
+To also package runtime jar dependencies, you'll need to:
+1. Delete the existing installation folder an all files downstream.  `%USERPROFILE%\.load-test-in-a-box` or `$HOME/.load-test-in-a-box`
+1. Launch by running `java -jar load-test-in-a-box.jar` (in load-test-in-a-box/backend/target)
+1. Edit the snail4j.json in the installation folder that gets created in the above step. Set `mavenOnline` to true and `snail4jMavenRepo` to false.
+1. Kill and restart the `java -jar load-test-in-a-box.jar` to pickup the above setting.
+1. Navigate in your browser to localhost:9876 and launch the SUT -- just put a check in the box.
+1. Optionally, confirm download activity of runtime dependencies in log files in `$HOME/.load-test-in-a-box/log`
+1. Shut down the `java -jar` so the jar can be overwritten.
+1. run `load-test-in-a-box/build/packageAndFinalBuild.sh` to recreate the jar with both compile-time and run-time dependencies.
 
 
 ## Source Tree -- Big Picture
