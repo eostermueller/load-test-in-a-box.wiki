@@ -44,7 +44,7 @@ To also package runtime jar dependencies, you'll need to:
 1. Optionally, confirm download activity of runtime dependencies in log files in `$HOME/.load-test-in-a-box/log`
 1. Shut down the `java -jar` so the jar can be overwritten.
 1. run `load-test-in-a-box/build/packageAndFinalBuild.sh` to recreate the jar with both compile-time and run-time dependencies.
-
+1. To test, delete the local maven repo, delete the $HOME/.load-test-in-a-box, then launch the uber jar, check the box to start the SUT and make sure it starts correctly and the markdown renders ok.
 
 ## Source Tree -- Big Picture
 The instructions above will create the folder structure below.
