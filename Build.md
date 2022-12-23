@@ -1,8 +1,8 @@
 
 # Running the load-test-in-a-box
-[The quickstart](https://github.com/eostermueller/load-test-in-a-box/wiki/Quickstart) shows how to get started.  Download/run analyze performance defects that come pre-packaged.
+Use [this quickstart](https://github.com/eostermueller/load-test-in-a-box/wiki/Quickstart) to download, run and analyze pre-packaged Java app performance defects under load on your own desktop.
 
-If you want to build the uber jar, keep reading :-)
+If you want to build the load-test-in-a-box uber jar, keep reading :-)
 
 # Prerequisites to Build load-test-in-a-box Uber Jar
 
