@@ -1,4 +1,7 @@
 
+# Setting JAVA_HOME  
+[Setting JAVA_HOME](https://pds.nasa.gov/datastandards/training/documents/Finding%20and%20Setting%20JAVA%20HOME.pdf)
+
 # Install
 
 Running snail4j (java -jar snail4j.jar) creates a folder named .snail4j in the current user's home directory and  a number of subfolders are created there.  This is where the snail4j "system under test" is launched from.
