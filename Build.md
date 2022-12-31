@@ -36,9 +36,9 @@ chmod +x *.sh
 ```
 At this point, the load-test-in-a-box.jar will get created but it's not ready it -- only compile-time jar dependencies will be packaged.
 To also package runtime jar dependencies, you'll need to:
-1. Delete the existing installation folder an all files downstream.  `%USERPROFILE%\.load-test-in-a-box` or `$HOME/.load-test-in-a-box`
+1. Delete the existing installation folder and all files downstream.  `%USERPROFILE%\.load-test-in-a-box` or `$HOME/.load-test-in-a-box`
 1. Launch by running `java -jar load-test-in-a-box.jar` (in load-test-in-a-box/backend/target)
-1. Edit the snail4j.json in the installation folder that gets created in the above step. Set `mavenOnline` to true and `snail4jMavenRepo` to false.  This downloads SUT runtime dependencies from the internet to the local maven repo, which is essentially a collecting point for jar files to be packaged in load-test-in-a-box.jar (["Motivation"](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution)).
+1. Edit the load-test-in-a-box.json in the installation folder that gets created in the above step. Set `mavenOnline` to true and `snail4jMavenRepo` to false.  This downloads SUT runtime dependencies from the internet to the local maven repo, which is essentially a collecting point for jar files to be packaged in load-test-in-a-box.jar (["Motivation"](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution)).
 1. Kill and restart the `java -jar load-test-in-a-box.jar` to pickup the above setting.
 1. Navigate in your browser to localhost:9876 and launch the SUT -- just put a check in the box, and wait for the SUT to fully start.
 1. Optionally, confirm download activity of runtime dependencies in log files in `$HOME/.load-test-in-a-box/log`
