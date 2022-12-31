@@ -16,7 +16,7 @@ If you want to build the load-test-in-a-box uber jar, keep reading :-)
 Why is the build so complicated, requiring lots of doc (this page) to explain?
 
 Not only is it complicated, the main build takes 30-ish minutes.  Why?
-* It's complicated because snailj was designed to operate without internet access.  See the [No Friction Distribution](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution) policy which encourages wider distribution.
+* It's complicated because load-test-in-a-box was designed to operate without internet access.  See the [No Friction Distribution](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution) policy which encourages wider distribution.
 * The full build takes 30-ish minutes because 
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
