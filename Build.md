@@ -20,7 +20,7 @@ Not only is it complicated, the main build takes 30-ish minutes.  Why?
 * The full build takes 30-ish minutes because 
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
- * Yes, compile-time dependencies are packaged in a maven repo inside the uber jar file.  Additionally, the builder needs to launch a 'provisional' uber jar, launch the SUT/LG and shut them both down, so that RUNTIME dependencies (like maven plugins used to compile/run the SUT) can be downloaded and subsequently packaged into the uber jar.
+ * Yes, compile-time dependencies are packaged in a maven repo inside the uber jar file.  Additionally, the builder needs to launch a 'provisional' uber jar(aka the agent) , launch the SUT/LG and shut them both down, so that RUNTIME dependencies (like maven plugins used to compile/run the SUT) can be downloaded and subsequently packaged into the uber jar.  Additionally, this process also compiles and builds the SUT which is NOT done by simpleBuild.sh. 
 So yes it's complicated, but this page should make it easier.  Also, understanding the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) helps understand what pieces are built and packaged.
 
 # Build
