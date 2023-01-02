@@ -20,11 +20,12 @@ Not only is it complicated, the main build takes 30-ish minutes.  Why?
 * The full build takes 30-ish minutes because 
   * several other packages are used (jmeter, glowroot, maven, others) ....and that requires downloads, installs, etc... 
   * Building data for a 700mb h2 db takes time.  This db has a few million of rows (built on the [postgres pgbench schema](https://www.postgresql.org/docs/current/pgbench.html) ) to show realistic db performance successes and failures.
-
+ * Yes, compile-time dependencies are packaged in a maven repo inside the uber jar file.  Additionally, the builder needs to launch a 'provisional' uber jar, launch the SUT/LG and shut them both down, so that RUNTIME dependencies (like maven plugins used to compile/run the SUT) can be downloaded and subsequently packaged into the uber jar.
 So yes it's complicated, but this page should make it easier.  Also, understanding the [architecture](https://github.com/eostermueller/performanceAnalysisWorkbench/wiki/Architecture) helps understand what pieces are built and packaged.
 
 # Build
 These steps generally do not require a deep understanding of the load-test-in-a-box No Friction Deployment -- but they can certainly help you understand it.
+WARNING:  the "cleanAndBuild.sh" build will delete your maven local repository (%USERPROFILE%\.m2\repository or $HOME/.m2/repository).
 
 ## Full Build (takes 30-ish minutes)
 Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the load-test-in-a-box java agent.
