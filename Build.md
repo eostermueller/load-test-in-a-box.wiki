@@ -25,7 +25,8 @@ So yes it's complicated, but this page should make it easier.  Also, understandi
 
 # Build
 These steps generally do not require a deep understanding of the load-test-in-a-box No Friction Deployment -- but they can certainly help you understand it.
-WARNING:  the "cleanAndBuild.sh" build will delete your maven local repository (%USERPROFILE%\.m2\repository or $HOME/.m2/repository).
+
+**WARNING:  the "cleanAndBuild.sh" build will delete your maven local repository (%USERPROFILE%\.m2\repository or $HOME/.m2/repository).**
 
 ## Full Build (takes 30-ish minutes)
 Once a full build is done, simpleBuild.sh takes about 1-2 minutes to run -- it builds the angular UI and the load-test-in-a-box java agent.
