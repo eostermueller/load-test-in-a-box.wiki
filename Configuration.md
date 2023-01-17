@@ -1,6 +1,15 @@
 
 # Setting JAVA_HOME  
-[Setting JAVA_HOME](https://pds.nasa.gov/datastandards/training/documents/Finding%20and%20Setting%20JAVA%20HOME.pdf)
+
+Per the architecture page, there are three main components to load-test-in-a-box:  agent, SUT, load generator.
+Here's how to specify the JVM of each of this:
+| load-test-in-a-box Component | Technique for selecting JVM |
+|------------------------------|-----------------------------|
+| agent                        | invoke the java executable of your choice when launching the agent uber jar, load-test-in-a-box_agent-0.0.3.jar |
+| SUT (System Under Test}      | Use JAVA_HOME to configure which JVM is used for the SUT. |
+| Load Generator (JMeter)      | Use JAVA_HOME, per [https://jmeter.apache.org/usermanual/get-started.html#running](this JMeter doc).|
+
+Instructions for [setting JAVA_HOME](https://pds.nasa.gov/datastandards/training/documents/Finding%20and%20Setting%20JAVA%20HOME.pdf)
 
 # Install
 
