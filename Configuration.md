@@ -13,10 +13,10 @@ Instructions for [setting JAVA_HOME](https://pds.nasa.gov/datastandards/training
 
 # Install
 
-Running snail4j (java -jar snail4j.jar) creates a folder named .snail4j in the current user's home directory and  a number of subfolders are created there.  This is where the snail4j "system under test" is launched from.
-snail4j checks for these subfolders every time it launches, and replaces them (and their contents) if they're absent.
+Running load-test-in-a-box (java -jar  load-test-in-a-box_agent-0.0.3.jar) creates a folder named .load-test-in-a-box in the current user's home directory ($HOME or %USERPROFILE%) and a number of subfolders are created there.  This is where the load-test-in-a-box "system under test" is launched from.
+load-test-in-a-box checks for these subfolders every time it launches, and replaces them (and their contents) if they're absent.
 
-`.snail4j`
+`.load-test-in-a-box`
 
 `├── apache-maven-3.6.2`
 
@@ -40,11 +40,11 @@ snail4j checks for these subfolders every time it launches, and replaces them (a
 
 # Configuration
 
-After 'java -jar snail4j.jar' launches, the install process create snail4j.json in the .snail4j folder.  This is the main configuration file.  After any changes to this file, snail4j must be restarted.
+After 'java -jar  load-test-in-a-box_agent-0.0.3.jar' launches, the install process create load-test-in-a-box.json in the .load-test-in-a-box folder.  This is the main configuration file.  After any changes to this file, load-test-in-a-box must be restarted.
 
 Documentation for selected elements:
 
-* mavenOnline - Set this to true when compiling/building snail4j for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository.  Default value:  false.
+* mavenOnline - Set this to true when compiling/building load-test-in-a-box for your self, so maven dependencies are downloaded.  By default, all dependencies for the fully packaged/released snail4j uber jar should be installed into .snail4j/repository.  Default value:  false.
 
 * snail4jMavenRepo - Set this to true when you want the SUT and Load Generator to use the maven repo packaged in the .snail4j/repository.  When 'false', the default maven local repo is used.  Default value: true.
 
