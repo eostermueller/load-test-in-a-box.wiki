@@ -1,8 +1,8 @@
 
 # Setting JAVA_HOME  
 
-Per the architecture page, there are three main components to load-test-in-a-box:  agent, SUT, load generator.
-Here's how to specify the JVM of each of this:
+Per the [architecture page](Architecture), there are three main components to load-test-in-a-box:  agent, SUT, load generator.
+Here's how to specify the JVM of each:
 | load-test-in-a-box Component | Technique for selecting JVM |
 |------------------------------|-----------------------------|
 | agent                        | invoke the java executable of your choice when launching the agent uber jar, load-test-in-a-box_agent-0.0.3.jar |
