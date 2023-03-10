@@ -4,31 +4,10 @@
 1. Add a java class with a no-arg constructor and one or more public methods to $HOME/.load-test-in-a-box/sutApp/src/main/java.  Feel free to create your own folders here in your own package space. load-test-in-a-box will re-instantiated your class every time the load generator makes a call, very much like 
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
 1. Annotate the code.  
-    ```
-    package com.github.goofey;
-    
-    import com.github.eostermueller.snail4j.workload.annotations.Load;
-    import com.github.eostermueller.snail4j.workload.annotations.UserInterfaceDescription;
-    
-    public class MyPerfTest {
-    
-    	@Load(
-    			useCase = "which-java-approach-is-fastest", 
-    			value = {@UserInterfaceDescription("option-1")}
-    			)	
-    	public void thisIsFast() {
-    		//do something fast
-    	}
-    	@Load(
-    			useCase = "which-java-approach-is-fastest", 
-    			value = {@UserInterfaceDescription("option-2")}
-    			)	
-    	public void thisIsSlow() {
-    		//do something slow
-    	}
-    }
-    
-    ```
+    ![image](https://user-images.githubusercontent.com/175773/224430972-e632a1a7-1dff-477a-afae-2732f140f33b.png)
+
+
+
     
 # Integrate Sample Code with load-test-in-a-box Resources
 
