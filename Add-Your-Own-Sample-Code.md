@@ -43,7 +43,7 @@ Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, w
 ![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
 
 # Wiremock
-What does this output from the JDK's jstack executable telling you?
+The following is output from running "jstack <myPid>", where <myPid> is the process id of the load-test-in-a-box SUT.  The jstack executable is located in the JDK's 'bin' folder.  What does this mean when you see this from a thread dump captured from a system under load?
 ```
 "http-nio-9675-exec-10" #67 daemon prio=5 os_prio=0 tid=0x000002e65baad800 nid=0x6018 runnable [0x000000eb1ecfc000]
    java.lang.Thread.State: RUNNABLE
