@@ -21,12 +21,12 @@ How close does performance in your test environment match that in production?  l
 
 ## Java code to get a connection to H2
 1. Create a class like MyPerfTest.java, shown above.
-1. Then add [the code highlighted in yellow](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/dataaccess_2/AccountMgr2.java#L23-L54) to it.
+1. Then add [this code highlighted in yellow](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/dataaccess_2/AccountMgr2.java#L23-L54) to it.
 1. Then add code like this to retrieve the JDBC connection:
     ```java.sql.Connection myConnection = this.getConnection();```
 
 ## About the 3+ Million Row DB
-When you start the load-test-in-a-box SUT, an H2 db with 3+ million rows of data launches with it.  It's schema is roughly modeled after Postgres "PGBENCH" ([doc](https://www.postgresql.org/docs/current/pgbench.html), [source code](https://github.com/postgres/postgres/blob/master/src/bin/pgbench/pgbench.c) ).  
+Starting the SUT also starts a disk-based H2 db in a JVM separate from the SUT.  It's schema is roughly modeled after Postgres "PGBENCH" ([doc](https://www.postgresql.org/docs/current/pgbench.html), [source code](https://github.com/postgres/postgres/blob/master/src/bin/pgbench/pgbench.c) ).  
 [Here is the part of the build](https://github.com/eostermueller/load-test-in-a-box/blob/8b46301e0070867c4af9b3fe59ac292cc0d45b6f/build/buildDeps.sh#L10-L12) that creates the schema and loads all the data into the H2 data.
 
 
