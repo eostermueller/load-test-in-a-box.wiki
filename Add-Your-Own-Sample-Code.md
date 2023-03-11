@@ -1,7 +1,7 @@
 # Add Your Own Sample Java Code
 
 1. Launch the load-test-in-a-box uber jar.  In the browser GUI at http://localhost:8675,  and start the SUT.  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.
-1. Create a folder for the package for your new class here: $HOME/.load-test-in-a-box/sutApp/src/main/java.  EXAMPLE:  If your package is ```com.github.goofey```, create $HOME/.load-test-in-a-box/sutApp/src/main/java/com/github/goofey. 
+1. Create a folder for the package for your new class here: $HOME/.load-test-in-a-box/sutApp/src/main/java.  EXAMPLE:  If your package is ```com.github.goofey```, create ```$HOME/.load-test-in-a-box/sutApp/src/main/java/com/github/goofey```. 
 1. Add a java class with a no-arg constructor and one or more public methods to the package you created above.  The load-test-in-a-box will re-instantiate your class every time the load generator makes a call, very much like 
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
 1. Annotate the code as shown here:
