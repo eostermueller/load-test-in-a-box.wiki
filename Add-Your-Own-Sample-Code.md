@@ -29,6 +29,14 @@ How close does performance in your test environment match that in production?  l
 Starting the SUT also starts a disk-based H2 db in a JVM separate from the SUT.  It's schema is roughly modeled after Postgres "PGBENCH" ([doc](https://www.postgresql.org/docs/current/pgbench.html), [source code](https://github.com/postgres/postgres/blob/master/src/bin/pgbench/pgbench.c) ).  
 [Here is the part of the build](https://github.com/eostermueller/load-test-in-a-box/blob/8b46301e0070867c4af9b3fe59ac292cc0d45b6f/build/buildDeps.sh#L10-L12) that creates the schema and loads all the data into the H2 data.
 
+## SQL Client
+
+Below is one way to view the schemas/data in the db.  Be sure to replace ```MY_WINDOWS_USER``` with your windows users.  For example, when I enter ```echo %USERPROFILE%``` from cmd.exe, I get ```C:\Users\eoste```, so replace ```MY_WINDOWS_USER``` with ```eoste```.
+1. [Download Squirrel](https://squirrel-sql.sourceforge.io/#installation) -- an open source java JDBC client
+1. Configure the h2 jdbc driver to use this jar file:  ```C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/repository/com/h2database/h2/1.4.191/h2-1.4.191.jar```
+1. Use this JDBC URL:  ```jdbc:h2:tcp://localhost:10675/C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/data/perfSandboxDb;SCHEMA=S01;AUTO_SERVER=TRUE```
+
+![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
 
 
 # Wiremock
