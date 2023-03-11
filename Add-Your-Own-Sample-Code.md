@@ -20,6 +20,7 @@
 
 ## H2
 
+1. Implement code [like this](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/dataaccess_3/AccountMgr3.java#L23-L39) to retrieve a JDBC connection to the H2 database with 3+ million rows of records.
 
 
 ## Wiremock
