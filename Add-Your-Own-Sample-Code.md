@@ -21,6 +21,13 @@
 ## H2
 
 1. Implement code [like this](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/dataaccess_3/AccountMgr3.java#L23-L39) to retrieve a JDBC connection to the H2 database with 3+ million rows of records.
+1. Then add code like this to retrieve the JDBC connection:
+    '''java.sql.Connection con = this.getPerfSandboxSingleton.getConnection();```
 
 
 ## Wiremock
+
+1. Start with the same "AppContext" code from the above JDBC example.
+1. Just like in [this example](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30-L38) use this code to create the URL used to access a wiremock URL to the path ```/noDelay```:
+    ```this.getAppContext().getWiremockBaseUrl() + "/noDelay"```
+1. Modify the json files here:  ```$HOME/.load-test-in-a-box/wiremock/src/main/resources/mappings``` according to [this Wiremock doc](https://wiremock.org/docs/running-standalone/).  Just look for the section titled ```JSON file configuration```.
