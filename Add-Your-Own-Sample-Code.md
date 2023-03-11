@@ -31,7 +31,9 @@ Starting the SUT also starts a disk-based H2 db in a JVM separate from the SUT. 
 
 ## SQL Client
 
-Below is one way to view the schemas/data in the db.  Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, when I enter ```echo %USERPROFILE%``` from cmd.exe, I get ```C:\Users\eoste```, so replace ```MY_WINDOWS_USER``` with ```eoste```.
+Below are instructions to use ```https://squirrel-sql.sourceforge.io/``` to view the schemas/data in the db.  These instructions are for MS-Win, but Squirrel runs on Mac and Linux also.
+
+Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, when I enter ```echo %USERPROFILE%``` from cmd.exe, I get ```C:\Users\eoste```, so replace ```MY_WINDOWS_USER``` with ```eoste```.
 1. [Download Squirrel](https://squirrel-sql.sourceforge.io/#installation) -- an open source java JDBC client
 1. Configure the h2 jdbc driver to use this jar file:  ```C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/repository/com/h2database/h2/1.4.191/h2-1.4.191.jar```
 1. Use this JDBC URL:  ```jdbc:h2:tcp://localhost:10675/C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/data/perfSandboxDb;SCHEMA=S02;AUTO_SERVER=TRUE```
