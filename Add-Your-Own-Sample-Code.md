@@ -17,7 +17,7 @@
 
     
 # H2
-How close does performance in your test environment match that in production?  load-test-in-a-box comes with an H2 db with 3+ million rows of data, for a little production realism.
+How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.
 
 ## Java code to get a connection to H2
 1. Create a class like MyPerfTest.java, shown above.
