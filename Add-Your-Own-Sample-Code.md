@@ -27,7 +27,7 @@
 
 ## Wiremock
 
-1. Start with the same "AppContext" code from the above JDBC example.
+1. Start with the same "AppContext" code from the above H2 example.
 1. Just like in [this example](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30-L38) use this code to create the URL used to access a wiremock URL to the path ```/noDelay```:
     ```this.getAppContext().getWiremockBaseUrl() + "/noDelay"```
 1. Modify the json files here:  ```$HOME/.load-test-in-a-box/wiremock/src/main/resources/mappings``` according to [this Wiremock doc](https://wiremock.org/docs/running-standalone/).  Just look for the section titled ```JSON file configuration```.
