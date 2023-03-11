@@ -43,6 +43,14 @@ Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, w
 ![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
 
 # Wiremock
+What does this output from the JDK's jstack executable telling you?
+```
+"http-nio-9675-exec-10" #67 daemon prio=5 os_prio=0 tid=0x000002e65baad800 nid=0x6018 runnable [0x000000eb1ecfc000]
+   java.lang.Thread.State: RUNNABLE
+	at java.net.SocketInputStream.socketRead0(Native Method)
+   >> SNIP!! <<
+```
+This means that the SUT is waiting on a network response from some other 'alien' system. The instance of Wirmock.org that launches with the SUT enables load-test-in-a-box end users to see this dreaded ```socketRead0```.
 
 1. Start with the same "AppContext" code from the above H2 example.
 1. Just like in [this example](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30-L38) use this code to create the URL used to access a wiremock URL to the path ```/noDelay```:
