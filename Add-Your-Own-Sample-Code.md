@@ -31,13 +31,13 @@ Starting the SUT also starts a disk-based H2 db in a JVM separate from the SUT. 
 
 ## SQL Client
 
-Below is one way to view the schemas/data in the db.  Be sure to replace ```MY_WINDOWS_USER``` with your windows users.  For example, when I enter ```echo %USERPROFILE%``` from cmd.exe, I get ```C:\Users\eoste```, so replace ```MY_WINDOWS_USER``` with ```eoste```.
+Below is one way to view the schemas/data in the db.  Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, when I enter ```echo %USERPROFILE%``` from cmd.exe, I get ```C:\Users\eoste```, so replace ```MY_WINDOWS_USER``` with ```eoste```.
 1. [Download Squirrel](https://squirrel-sql.sourceforge.io/#installation) -- an open source java JDBC client
 1. Configure the h2 jdbc driver to use this jar file:  ```C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/repository/com/h2database/h2/1.4.191/h2-1.4.191.jar```
-1. Use this JDBC URL:  ```jdbc:h2:tcp://localhost:10675/C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/data/perfSandboxDb;SCHEMA=S01;AUTO_SERVER=TRUE```
-
+1. Use this JDBC URL:  ```jdbc:h2:tcp://localhost:10675/C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/data/perfSandboxDb;SCHEMA=S02;AUTO_SERVER=TRUE```
 ![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
-
+## Tale of Two Schemas
+The structure of the S01 and S02 schemas is largely the same.  However, S01 has smaller record counts than S02.  Even though S01 has significantly fewer records, some indexes are intentionally missing and query times can be super slow -- a great troubleshooting moment to share with your end users.
 
 # Wiremock
 
