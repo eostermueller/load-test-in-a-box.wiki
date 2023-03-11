@@ -29,6 +29,9 @@ How close does performance in your test environment match that in production?  l
 Starting the SUT also starts a disk-based H2 db in a JVM separate from the SUT.  It's schema is roughly modeled after Postgres "PGBENCH" ([doc](https://www.postgresql.org/docs/current/pgbench.html), [source code](https://github.com/postgres/postgres/blob/master/src/bin/pgbench/pgbench.c) ).  
 [Here is the part of the build](https://github.com/eostermueller/load-test-in-a-box/blob/8b46301e0070867c4af9b3fe59ac292cc0d45b6f/build/buildDeps.sh#L10-L12) that creates the schema and loads all the data into the H2 data.  This happens when the uber jar is created -- long before y'all download it.  
 
+## Tale of Two Schemas
+The structure of the S01 and S02 schemas is largely the same.  However, S01 has smaller record counts than S02.  Even though S01 has significantly fewer records, some indexes are intentionally missing and query times can be super slow -- a great troubleshooting moment to share with your end users.
+
 ## SQL Client
 
 Below are instructions to use ```https://squirrel-sql.sourceforge.io/``` to view the schemas/data in the db.  These instructions are for MS-Win, but Squirrel runs on Mac and Linux also.
@@ -38,8 +41,6 @@ Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, w
 1. Configure the h2 jdbc driver to use this jar file:  ```C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/repository/com/h2database/h2/1.4.191/h2-1.4.191.jar```
 1. Use this JDBC URL:  ```jdbc:h2:tcp://localhost:10675/C:/Users/MY_WINDOWS_USER/.load-test-in-a-box/data/perfSandboxDb;SCHEMA=S02;AUTO_SERVER=TRUE```
 ![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
-## Tale of Two Schemas
-The structure of the S01 and S02 schemas is largely the same.  However, S01 has smaller record counts than S02.  Even though S01 has significantly fewer records, some indexes are intentionally missing and query times can be super slow -- a great troubleshooting moment to share with your end users.
 
 # Wiremock
 
