@@ -17,6 +17,8 @@
 
     
 # H2
+This section shows how/why to add code that connects to the H2 db.
+
 How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.  
 
 Most of the time, SQL response times in dev databases are super-fast because there are so few records -- no more than a few thousand rows in most of the tables.  But when row counts balloon in production, we discover quickly (at the end users' expense) which SQL need indexes and other tuning.
