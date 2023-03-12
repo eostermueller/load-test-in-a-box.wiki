@@ -23,6 +23,8 @@ Most of the time, SQL response times in dev databases are super-fast because the
 [This basic lesson on H2 query optimization](https://ostermueller.blogspot.com/2017/05/is-my-h2-query-slow-because-of-missing.html) gives developers important experience required to optimize SQL before the system is deployed in production.
 
 ## Java code to get a connection to H2
+The following shows how to add Java code to execute SQL against the load-test-in-a-box H2 database.
+
 1. Create a class like MyPerfTest.java, shown above.
 1. Then add [this code highlighted in yellow](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/dataaccess_2/AccountMgr2.java#L23-L54) to it.
 1. Then add code like this to retrieve the JDBC connection:
