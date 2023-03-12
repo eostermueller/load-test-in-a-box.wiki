@@ -1,4 +1,4 @@
-# Add Your Own Sample Java Code
+# Run Your Own Sample Java Code
 
 1. Launch the load-test-in-a-box uber jar.  In the browser GUI at http://localhost:8675,  and start the SUT (system under test).  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.
 1. Create a folder for the package for your new class here: $HOME/.load-test-in-a-box/sutApp/src/main/java.  EXAMPLE:  If your package is ```com.github.goofey```, create ```$HOME/.load-test-in-a-box/sutApp/src/main/java/com/github/goofey```. 
