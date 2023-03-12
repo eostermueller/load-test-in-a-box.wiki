@@ -58,6 +58,6 @@ The following is output from running "jstack 9999", where 9999 is the process id
 This means that the SUT is waiting on a network response from some other 'alien' process/system over tcp. The instance of Wirmock.org that launches with the SUT enables load-test-in-a-box end users to see this dreaded ```socketRead0```.
 
 1. Start with the same "AppContext" code from the above H2 example.
-1. Just like in [this example](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30-L38) use this code to create the URL used to access a wiremock URL to the path ```/noDelay```:
+1. Just like in [this example](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/alien/BackendHttpRequest.java#L30-L38) use this code to create the URL used to access wiremock with the path ```/noDelay```:
     ```this.getAppContext().getWiremockBaseUrl() + "/noDelay"```
 1. Modify the json files in this folder:  ```$HOME/.load-test-in-a-box/wiremock/src/main/resources/mappings``` according to [this Wiremock doc](https://wiremock.org/docs/running-standalone/).  Just look for the section titled ```JSON file configuration```.
