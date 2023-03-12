@@ -20,7 +20,7 @@
 How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.  
 
 Most of the time, SQL response times in dev databases are super-fast because there are so few records -- no more than a few thousand rows in most of the tables.  But when row counts balloon in production, we discover quickly (at the end users' expense) which SQL need indexes and other tuning.
-[This basic lesson on H2 query optimization](https://ostermueller.blogspot.com/2017/05/is-my-h2-query-slow-because-of-missing.html) gives developers important experience required to optimize SQL before the system is deployed in production.
+[This basic lesson on H2 query optimization](https://ostermueller.blogspot.com/2017/05/is-my-h2-query-slow-because-of-missing.html) gives developers important experience required to optimize SQL before the system is deployed in production. You can give your load-test-in-a-box end users this experience of troubleshooting/fixing slow queries.  The db in that blog post is the exact db deployed in load-test-in-a-box!
 
 ## Java code to get a connection to H2
 The following shows how to add Java code to execute SQL against the load-test-in-a-box H2 database.
