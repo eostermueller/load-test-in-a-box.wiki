@@ -13,7 +13,7 @@
     ```
 1. Stop the SUT, restart the uber jar, and start the SUT.  This will compile your new class.  Look in ```$HOME/.load-test-in-a-box/log/sutApp.log``` for compiler success/failure messages.
 1. Select "Advanced / @Load Annotations" and select the method you want to run (as shown in the right half of the above screenshot).
-1. Start the Load Generator.
+1. Start the Load Generator ('Main' page).
 
     
 # H2
