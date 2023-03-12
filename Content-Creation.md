@@ -9,5 +9,11 @@ Author quizzes or stories about teams struggling with performance that challenge
 
 # Step 3:  Distribute
 
+Instructions on how using the load-test-in-a-box original uber jar file to download a github repository with your code.
+
+Alternatively, you could fork load-test-in-a-box and distribute your own uber jar file.
+Start with the [build instructions](Build).
+
+
 
 
