@@ -1,6 +1,6 @@
 # Add Your Own Sample Java Code
 
-1. Launch the load-test-in-a-box uber jar.  In the browser GUI at http://localhost:8675,  and start the SUT.  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.
+1. Launch the load-test-in-a-box uber jar.  In the browser GUI at http://localhost:8675,  and start the SUT (system under test).  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.
 1. Create a folder for the package for your new class here: $HOME/.load-test-in-a-box/sutApp/src/main/java.  EXAMPLE:  If your package is ```com.github.goofey```, create ```$HOME/.load-test-in-a-box/sutApp/src/main/java/com/github/goofey```. 
 1. Add a java class with a no-arg constructor and one or more public methods to the package you created above.  The load-test-in-a-box will re-instantiate your class every time the load generator makes a call, very much like 
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
@@ -48,7 +48,7 @@ Be sure to replace ```MY_WINDOWS_USER``` with your windows user.  For example, w
 ![image](https://user-images.githubusercontent.com/175773/224514043-485407bd-9844-45f3-8075-8ee330d127a4.png)
 
 # Wiremock
-The following is output from running "jstack <myPid>", where <myPid> is the process id of the load-test-in-a-box SUT.  The jstack executable is located in the JDK's 'bin' folder.  What does this mean when you see this from a thread dump captured from a system under load?
+The following is output from running "jstack 9999", where 9999 is the process id of the load-test-in-a-box SUT.  The jstack executable is located in the JDK's 'bin' folder.  What does this mean when you see this from a thread dump captured from a system under load?
 ```
 "http-nio-9675-exec-10" #67 daemon prio=5 os_prio=0 tid=0x000002e65baad800 nid=0x6018 runnable [0x000000eb1ecfc000]
    java.lang.Thread.State: RUNNABLE
