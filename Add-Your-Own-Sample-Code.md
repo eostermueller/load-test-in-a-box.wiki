@@ -17,7 +17,7 @@
 
     
 # H2
-How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.
+How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.  The end users of our systems appreciate it when we find/fix performance problems before they do.  But it's super-tough to find missing database indexes until the db has been loaded with row counts that resemble production. [This blog](https://ostermueller.blogspot.com/2017/05/is-my-h2-query-slow-because-of-missing.html) shows you how to find/fix those missing indexes, and our db has more than enough data to make db response time slow without a good index.
 
 ## Java code to get a connection to H2
 1. Create a class like MyPerfTest.java, shown above.
