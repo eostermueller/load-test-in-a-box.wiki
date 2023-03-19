@@ -6,7 +6,7 @@
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
 1. As shown in the screenshot below, annotate the Java method(s) you want the load generator to invoke.  This annotation is designed to help you compare the performance of multiple **implementations** of the same **use case**.  For example, "Breadth First" and "Depth First" are two **implementations** of a [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal) **use case**.
     ![image](https://user-images.githubusercontent.com/175773/224467280-075425b3-d2e9-4127-b1f3-07fc9c24743a.png)
-1. Edit $HOME/.load-test-in-a-box/load-test-in-a-box.json.  Make sure the following property points to the package of the class you created in the above step.  Currently only one package is supported.
+1. Edit $HOME/.load-test-in-a-box/load-test-in-a-box.json.  Make sure the following property points to the package of the class you created in the above step.  Currently only one package is supported.  Without this, load-test-in-a-box would have to search then entire classloader, a super slow and memory-intensive task, even when using the incredible [classgraph](https://github.com/classgraph/classgraph) library.
     ```
       "useCaseSearchCriteria" : "com.github.goofey",
     ```
