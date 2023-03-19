@@ -4,9 +4,8 @@
 1. Create a folder for the package for your new java file here: $HOME/.load-test-in-a-box/sutApp/src/main/java.  EXAMPLE:  If your package is ```com.github.goofey```, create ```$HOME/.load-test-in-a-box/sutApp/src/main/java/com/github/goofey```. 
 1. Add a java class with a no-arg constructor and one or more public methods to the package you created above.  The load-test-in-a-box will re-instantiate your class every time the load generator makes a call, very much like 
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
-1. Annotate the Java method(s) you want the load generator to invoke as shown here:
+1. Annotate the Java method(s) you want the load generator to invoke as shown below.  This annotation is designed to compare performance of multiple implementations of the same use case.  For example, "Breadth First" and "Depth First" are two implementations of the same use case, which is [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal).
     ![image](https://user-images.githubusercontent.com/175773/224467280-075425b3-d2e9-4127-b1f3-07fc9c24743a.png)
-    This annotation is designed to help compare performance of multiple implementations of the same use case.  For example, "Breadth First" and "Depth First" are two implementations of the same use case, which is [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal).
 1. Edit $HOME/.load-test-in-a-box/load-test-in-a-box.json.  Make sure the following property points to the package of the class you created in the above step.
     ```
       "useCaseSearchCriteria" : "com.github.goofey",
