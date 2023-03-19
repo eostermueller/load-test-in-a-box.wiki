@@ -6,7 +6,7 @@
 [Spring protocol scope](https://docs.spring.io/spring-framework/docs/current/reference/html/core.html#beans-factory-scopes-prototype)
 1. Annotate the Java method(s) you want the load generator to invoke as shown below.  This annotation is designed to compare performance of multiple implementations of the same use case.  For example, "Breadth First" and "Depth First" are two implementations of the same use case, which is [tree traversal](https://en.wikipedia.org/wiki/Tree_traversal).
     ![image](https://user-images.githubusercontent.com/175773/224467280-075425b3-d2e9-4127-b1f3-07fc9c24743a.png)
-1. Edit $HOME/.load-test-in-a-box/load-test-in-a-box.json.  Make sure the following property points to the package of the class you created in the above step.
+1. Edit $HOME/.load-test-in-a-box/load-test-in-a-box.json.  Make sure the following property points to the package of the class you created in the above step.  Currently only one package is supported.
     ```
       "useCaseSearchCriteria" : "com.github.goofey",
     ```
