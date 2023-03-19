@@ -16,7 +16,7 @@
 
     
 # H2
-This section shows how/why to add code that connects to the H2 db.
+This section shows how/why to add code to connect to the H2 db that launches with the load-test-in-a-box SUT.
 
 How close does performance in your test environment match that in production?  load-test-in-a-box comes with an [H2 db](https://h2database.com/) with 3+ million rows of data, for a little production realism.  
 
