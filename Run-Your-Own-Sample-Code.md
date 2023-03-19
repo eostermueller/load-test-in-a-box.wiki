@@ -12,7 +12,7 @@
     ```
 1. Stop the SUT, restart the uber jar, and start the SUT.  This will compile your new class.  Look in ```$HOME/.load-test-in-a-box/log/sutApp.log``` for compiler success/failure messages.
 1. Select "Advanced / @Load Annotations" and select the method you want to run (as shown in the right half of the above screenshot).
-1. Start the Load Generator ('Main' page).
+1. Start the Load Generator ('Main' page).  To confirm that your class ies running, use the pre-installed glowroot or just stack traces from the JDK's jstack executable.  For jstack, you'll need the PID of the SUT, which you can find by hovering over "SUT" health indicator in the GUI (bottom left).
 
     
 # H2
