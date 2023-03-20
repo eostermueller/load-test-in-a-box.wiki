@@ -7,7 +7,7 @@
 * This doc will use the following screenshot for as an example.  The content for the material in the yellow rectangle comes from three markdown text files (three editor boxes on the left of the screenshot) located in a single folder.
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
-# Important Markdown Tree Facts
+# Markdown Tree Structure
 
 * load-test-in-a-box's markdown tree is a very simple two-level tree.  In the above screenshot, "Part I" and "Part II" are both **first level** nodes.  The pages that begin with "Problem #1" and "Problem #2" are **second level** nodes.
 * Each **first level** node
