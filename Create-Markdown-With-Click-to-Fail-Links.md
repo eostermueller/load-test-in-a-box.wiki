@@ -4,7 +4,7 @@
 * The markdown is displayed in load-test-in-a-box's Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
 * The markdown files are stored in the same folder structure as the SUT.
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code..
-* This doc will use the following screenshot for as an example.  The content in the yellow rectangle comes from three markdown text files (*.md) located in a single folder.
+* This doc will use the following screenshot for as an example.  The content in the yellow rectangle comes from three markdown text files (three editor boxes on the left of the screenshot) located in a single folder.
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
 # Instructions
