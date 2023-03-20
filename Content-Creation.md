@@ -11,7 +11,7 @@
 
 Instructions on how using the load-test-in-a-box original uber jar file to download a github repository with your code.
 
-After following steps 1 & 2, you should have you own code running and a click-to-fail link working and tested.
+After following Steps 1 & 2 above, on your own workstation, you should have you own code running inside load-test-in-a-box and a click-to-fail link working and tested.
 1. Stop the SUT and the uber jar (aka the agent).  
 1. Add everything downstream from ```$HOME/.load-test-in-a-box/sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  
 1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. 
