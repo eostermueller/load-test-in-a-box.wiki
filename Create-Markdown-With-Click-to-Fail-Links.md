@@ -9,13 +9,18 @@
 
 # Important Markdown Tree Facts
 
-* The markdown tree is a very simple two-level tree.  In the above screenshot, "Part I" and "Part II" are both **first level** nodes.  Each **first level** node can have an unlimited number of **second level** (aka child) nodes.  
+* load-test-in-a-box's markdown tree is a very simple two-level tree.  In the above screenshot, "Part I" and "Part II" are both **first level** nodes.  The pages that begin with "Problem #1" and "Problem #2" are **second level** nodes.
+* Each **first level** node
+  * can have an unlimited number of **second level** (aka child) nodes.  
+  * must be in a file named index.md.
+  * Each **first-level** node and all it's second-level children must be located in the same folder on the file system.
 * Only second level nodes can have text content in them.
-* A first-level node and all it's second-level children must be located in the same folder on the file system.
-* The file names for all first level nodes must be 'index.md'
 * Each markdown page uses proprietary meta-data to defined the name of the page as it is displayed in the tree and the sort order.
-  ```[meta]: # (sortOrder=1)
-[meta]: # (displayName=Problem #1 - Low Earth Orbit)```
+
+  ```[meta]: # (sortOrder=1)```
+
+  ```[meta]: # (displayName=Problem #1 - Low Earth Orbit)```
+
 # Creating Markdown
 
 1. Launch the load-test-in-a-box uber jar.  Open the browser GUI to http://localhost:8675, and start the SUT (system under test).  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.  If you've already started the SUT, there's no need to do it again.
