@@ -4,14 +4,14 @@
 * The markdown is displayed in load-test-in-a-box's Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
 * The markdown files are stored in the same folder structure as the SUT.
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code..
-* This doc will use the following screenshot for as an example.  The content in the yellow rectangle comes from three markdown text files (three editor boxes on the left of the screenshot) located in a single folder.
+* This doc will use the following screenshot for as an example.  The content for the material in the yellow rectangle comes from three markdown text files (three editor boxes on the left of the screenshot) located in a single folder.
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
-# Instructions
+# Creating Markdown
 
 1. Launch the load-test-in-a-box uber jar.  Open the browser GUI to http://localhost:8675, and start the SUT (system under test).  This fully unpacks the [prepackaged SUT](https://github.com/eostermueller/load-test-in-a-box_sut_sample) to your file system.  If you've already started the SUT, there's no need to do it again.
 1. Create a folder where you will create markdown with your content -- downstream from: $HOME/.load-test-in-a-box/sutApp/src/main/resources.  EXAMPLE:  If your package is ```com.github.goofey```, create ```$HOME/.load-test-in-a-box/sutApp/src/main/resources/com/github/goofey```. 
 1. Create a 
 
 
-# Add Click-To-Fail Links to Run Your Java Code
+# Creating Click-To-Fail Links to Run Your Java Code
