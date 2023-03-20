@@ -1,6 +1,6 @@
 
 # Overview:
-* There are two performance "scenario-puzzles" that come with load-test-in-a-box -- they're stories about performance challenges faced by development teams.  But you can create whatever kind of content you like.  The markdown is displayed in the Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
+* There are two performance "scenario-puzzles" stored in markdown (.md) text files that come with load-test-in-a-box -- they're stories about performance challenges faced by development teams.  But you can create whatever kind of content you like.  The markdown is displayed in the Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
 * The markdown files are stored with SUT.
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code..
 * This doc will use this screenshot for as an example:
