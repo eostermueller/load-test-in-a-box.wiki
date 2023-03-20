@@ -15,7 +15,7 @@
   * must be in a file named index.md.  This means only a single index.md in each folder used for markdown.
   * Each **first-level** node and all it's second-level children must be located in the same folder on the file system.
 * Only second level nodes can have text content in them.
-* Each markdown page uses the proprietary meta-data below to defined the name of the page as it is displayed in the tree and the sort order.
+* Each markdown page uses the proprietary meta-data below to defined the name of the page as it is displayed in the tree and the sort order that orders both first and second level sibling nodes.
 
   ```[meta]: # (sortOrder=1)```
 
