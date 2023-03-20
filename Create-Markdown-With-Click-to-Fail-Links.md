@@ -30,4 +30,30 @@
 
 
 # Creating Click-to-Fail Links to Run Your Java Code
-y
+
+1. Select the code that you want your end user to run and then get the encrypted key for that code from the load-test-in-a-box-gui.
+  * Use the "Advanced / @Load Annotations" menu to select the code.
+  * Navigate to the "Advanced / Workload" menu and select the button labeled "Copy to Clipboard ( Current Workload / Encrypted )"
+  ![image](https://user-images.githubusercontent.com/175773/226243699-3d853aaa-32f1-4666-9bf0-7bf0cfef0b38.png)
+1. Create a new line in the $HOME/.load-test-in-a-box/sutApp/src/main/resources/alias.properties in the form of "myAlias=encryptedKey", where "myAlias" is the word (no spaces) that you want the end user to click on to launch your code.  The following shows one example:
+  ```nicola=0s458b4oBMq1ch7tO9LEi40B+j8wDBRYfU8zOaGS0PUdb3F6wdklgiFbsIgqig/q9C4f70iBWNmVj+77eHjaAwAIFcTxNalAyFEMjQNJArDGojncHnlZPSK4QOTK8klG0PsMgAFNvpfTUakjlcttRcwz3Ud8v20C4vayfZKyYBqOG4NCGyIAnNMaPyhsQjKgbfKp2agDrft7G7OLoaTptd56GgGqBJ9bmMFLkcp+uDbNk/FKmNYqEnikBfncqo6vGVdVj9oS+nDoiMeaK0gcve/8lVzaXvZGElk2Y44GW65ipsgdH0lrzmM43u2vIXiAA+3rSG0IFyph2J02TAK+lZu8VhK856nq8nN36Jr0A9x3amkYkJg68d63vhHhSSuzZOmy5VmYlozzgRZA5nRMCLWwHJp/c4tCn6VTLhltdUkJ1kSWxFVTc3MGQOUG/kdAOO0t+R1DGAw=```
+1. Add the Click-to-Fail link in the markdown page.  The name of the alias must be surrounded by curly braces and preceded by an exclamation point.  Blank lines must come before and after as shown here: 
+  ```
+Click on the link below:
+
+!{nicola}
+
+Be sure to capture a thread dump using 'jstack <pid>' to understand the impact of this code.
+```
+1. The result should look like this:
+  ![image](https://user-images.githubusercontent.com/175773/226246105-ee634e60-0480-4722-ae12-c20474bc745b.png)
+1. Finally, test the Click-to-Fail link by capturing a thread dump and confirming the a stacktrace with the selected code.
+  ```"http-nio-9675-exec-3" #62 daemon prio=5 os_prio=0 cpu=171.88ms elapsed=56.66s tid=0x00000109f7957800 nid=0x2348 waiting on condition  [0x00000007311fc000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(java.base@14.0.2/Native Method)
+	at com.github.goofey.MyPerfTest.thisIsFast(MyPerfTest.java:15)
+	at jdk.internal.reflect.GeneratedMethodAccessor111.invoke(Unknown Source)
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(java.base@14.0.2/DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(java.base@14.0.2/Method.java:564)
+	at com.github.eostermueller.snail4j.workload.engine.MethodExecutorImpl.invoke(MethodExecutorImpl.java:69)
+```
