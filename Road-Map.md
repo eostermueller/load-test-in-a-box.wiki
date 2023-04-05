@@ -1,7 +1,7 @@
-# Performance Analysis Workbench (PAW) Priorities
+# Project Priorities
 The following types of bug fixes and enhancement requests will get the most priority.
 
-Before getting started, one important concept in PAW is the "Workload Key".
+Before getting started, one important concept is the "Workload Key".
 It is a JSON string that specifies what code to run.
 The key can also be encrypted into a text string that can be presented to an end user.
 For example, give a PAW user two different keys and ask them which key has problematic concurrency?
