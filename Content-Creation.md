@@ -18,7 +18,8 @@ After following Steps 1 & 2 above, on your own workstation, you should have you 
 1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository violates the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
 ```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
 
+# Adding code with Additional Dependencies
 
-
+If you want to add code with dependencies not already in the local Maven repository ( $HOME/.load-test-in-a-box/repository ), then you should [use these instructions](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) to build uber jar from scratch.  
 
 
