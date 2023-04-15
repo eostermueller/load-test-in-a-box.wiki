@@ -19,6 +19,7 @@ Want to distribute your own code that depends on jar files not already in load-t
     ```  "mavenOnline" : false,```
 
     IMPORTANT NOTE:  Enabling maven to download jars like this abandons the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
+1. The next time you check the checkbox to launch the SUT, maven will download the newly-added dependent .jar files to ```.load-test-in-a-box/repository``` (load-test-in-a-box's local maven repo).
 
 ### Bigger Changes
 
