@@ -4,17 +4,18 @@
 * The markdown is displayed in load-test-in-a-box's Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
 * The markdown files are stored in the same folder structure as the SUT.  The markdown files that come with load-test-in-a-box are [here](https://github.com/eostermueller/load-test-in-a-box_sut_sample/tree/master/src/main/resources/com/github/eostermueller/tjp2/markdown/part01). 
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code.
-* This doc will use the following screenshot for as an example.  The content for the material in the yellow rectangle comes from three markdown text files that must reside in a single folder.  See the three notepad windows on the left for the content.
+* This doc will use the following screenshot for as an example.  
+* The content for the material in the yellow rectangle comes from three markdown text files that must reside in a single folder. 
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
 # Markdown Tree Structure
 
 * load-test-in-a-box's markdown tree is a very simple two-level tree.  In the above screenshot, "Part I" and "Part II" are both **first level** nodes.  The pages that begin with "Problem #1" and "Problem #2" are **second level** nodes.
 * Each **first level** node
-  * can have an unlimited number of **second level** (aka child) nodes.  
-  * must be in a file named index.md.  This means only a single index.md in each folder used for markdown.
   * Each **first-level** node and all it's second-level children must be located in the same folder on the file system.
-* Only second level nodes can have text content in them.
+  * Each **first-level** node can have an unlimited number of **second level** (aka child) nodes.  
+  * The text for the **first-level** node (ex:  'Part I' or 'Part II') must be in a file named index.md.  This means only a single index.md in each folder with markdown files.
+* Only second level nodes can have markdown text content in them.
 * Each markdown page uses the proprietary meta-data lines below to define the name of the page as it is displayed in the tree in the GUI and the sort order that orders both first and second level sibling nodes.  
 
   ```[meta]: # (sortOrder=1)```
