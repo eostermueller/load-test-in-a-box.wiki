@@ -33,7 +33,7 @@
 # Creating Click-to-Fail Links to Run Your Java Code
 
 1. Select the code that you want your end user to run and then get the encrypted key for that code from the load-test-in-a-box-gui.
-  * Use the "Advanced / @Load Annotations" menu to select the code.
+  * Use the "Advanced / @Load Annotations" menu to select the code you want to run.
   * Navigate to the "Advanced / Workload" menu and select the button labeled "Copy to Clipboard ( Current Workload / Encrypted )"
   ![image](https://user-images.githubusercontent.com/175773/226243699-3d853aaa-32f1-4666-9bf0-7bf0cfef0b38.png)
 1. Create a new line in the $HOME/.load-test-in-a-box/sutApp/src/main/resources/alias.properties in the form of "myAlias=encryptedKey", where "myAlias" is the word (no spaces) that you want the end user to click on to launch your code.  The following shows one example:
