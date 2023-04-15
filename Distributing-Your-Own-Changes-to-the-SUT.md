@@ -28,5 +28,13 @@ Want to distribute your own code that depends on jar files not already in load-t
 
 If you want to make/distribute changes not detailed above, [use these instructions](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) to build uber jar from scratch.  
 
+#### Launching Additional Process
 For example, let's say you want to launch additional backend systems, say a [Kafka](https://kafka.apache.org/) or ActiveMQ server.  You would update the [processManager](https://github.com/eostermueller/load-test-in-a-box/tree/master/processManager) to launch Kafka or ActiveMQ processes.  
-Of course your code could hard-code connection strings to these processes. But what if end users have tcp port conflicts? load-test-in-a-box uses parameters in $HOME/.load-test-in-a-box/load-test-in-a-box.json so users can configure whatever ports work for them (for all ports mentioned on the [architecture diagram](https://github.com/eostermueller/load-test-in-a-box#architecture).  The SUT's [AppContext](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/AppContext.java) assembles connection strings using the ports configured in load-test-in-a-box.json.  In the future, this 'dynamic connection string' approach might be enhanced to enable the user to select which machine a particular component runs on, which would be fantastic for comparing performance between two processes that are co-located on a single machine to the same processes deployed across longer/slower network segments.
+
+#### Avoiding TCP Port Conflicts
+
+Of course your code could hard-code the host/port in connection strings to these processes. But what if end users have tcp port conflicts? 
+
+To change the default tcp port (9867) for the uber jar, just launch ```java -Dserver.port=8888 -jar myJar.jar```.   For all other ports mentioned on the [architecture diagram](https://github.com/eostermueller/load-test-in-a-box#architecture), parameters in ```$HOME/.load-test-in-a-box/load-test-in-a-box.json``` configure the ports in case of conflicts.  
+
+The SUT's [AppContext](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/AppContext.java) assembles connection strings using the ports configured in load-test-in-a-box.json.  In the future, this 'dynamic connection string' approach might be enhanced to enable the user to select which machine a particular component runs on, which would be fantastic for comparing performance between two processes that are co-located on a single machine to the same processes deployed across longer/slower network segments.
