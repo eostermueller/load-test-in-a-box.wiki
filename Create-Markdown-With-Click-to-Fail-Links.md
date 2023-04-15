@@ -2,9 +2,9 @@
 # Overview:
 * load-test-in-a-box comes with two performance "scenario-puzzles" stored in markdown (.md) text files.  These are stories about performance challenges faced by development teams.  But you can create whatever kind of content you like, with Click-to-Fail links that launch your code.
 * The markdown is displayed in load-test-in-a-box's Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
-* The markdown files are stored in the same folder structure as the SUT.  The default markdown files are [here](https://github.com/eostermueller/load-test-in-a-box_sut_sample/tree/master/src/main/resources/com/github/eostermueller/tjp2/markdown/part01). 
-* The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code..
-* This doc will use the following screenshot for as an example.  The content for the material in the yellow rectangle comes from three markdown text files (three editor boxes on the left of the screenshot) located in a single folder.
+* The markdown files are stored in the same folder structure as the SUT.  The markdown files that come with load-test-in-a-box are [here](https://github.com/eostermueller/load-test-in-a-box_sut_sample/tree/master/src/main/resources/com/github/eostermueller/tjp2/markdown/part01). 
+* The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code.
+* This doc will use the following screenshot for as an example.  The content for the material in the yellow rectangle comes from three markdown text files that must reside in a single folder.  See the three notepad windows on the left for the content.
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
 # Markdown Tree Structure
