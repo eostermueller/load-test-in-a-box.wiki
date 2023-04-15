@@ -15,3 +15,6 @@ When contributing code to load-test-in-a-box, here is what "No Friction" means f
 * All Maven dependencies (and other ones too :-) ), except for a 1.8 jdk or greater, must be pre-packaged in the load-test-in-a-box uber jar.  During a full build ([[doc here|build]]), [this build script](https://github.com/eostermueller/load-test-in-a-box/blob/master/build/packageMavenRepo.sh) zips your default dev Maven repo into src/main/resources/repository.zip, which gets included in the load-test-in-a-box uber jar, and is unzipped to $HOME\.load-test-in-a-box\repository or %USERPROFILE%\.load-test-in-a-box\repository during spring boot startup.
 
 See the [Build](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) page for more details.
+
+# Exceptions
+Documentation for any features that violate this policy will specifically mention the violation.
