@@ -32,7 +32,7 @@ Want to distribute your own code that depends on jar files not already in load-t
 
     ```  "mavenOnline" : false,```
 
-    IMPORTANT NOTE #1:  By making this change, you're abandoning the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
+    IMPORTANT NOTE:  Enabling maven to download jars like this abandons the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
 
 ### Bigger Changes
 
