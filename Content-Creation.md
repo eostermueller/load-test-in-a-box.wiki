@@ -1,4 +1,4 @@
-This page is for people who want to write/run/distribute their own code inside load-test-in-a-box and create "scenario-puzzles" or other markdown curriculum that end users and read/navigate.  In the markdown, you can create "Click-to-Fail" links that end users can use to launch your code.
+This page is for people who want to write/run/distribute their own code inside load-test-in-a-box and create "scenario-puzzles" or other markdown curriculum that end users and read/navigate.  In the markdown, you can create "Click-to-Fail" links end users will click to launch your code.
 
 # Step 1:  Add your own code and run it in load-test-in-a-box
 
