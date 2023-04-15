@@ -2,6 +2,8 @@ After following "Content Creation" Steps 1 & 2 [detailed here](https://github.co
 
 The following steps show how to distribute those changes so others can run them.
 
+# Distribution Approach #1
+
 1. Make sure the SUT is stopped (uncheck the "System Under Test" checkbox).  Also stop the uber jar (aka the agent).  
 1. Most all content creation happens downstream from ```$HOME/.load-test-in-a-box/sutApp```.  Add everything downstream from ```sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  Just to be clear, the folder ```sutApp``` must NOT be in the repo -- just its child files/folders.
 
@@ -9,6 +11,11 @@ The following steps show how to distribute those changes so others can run them.
 1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository abandons the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
 
     ```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
+# Distribution Approach #2 -- A Bit Hacky
+If you like the above github.com repo approach, perhaps because you don't want to violate the No Friction Policy, you could instead 
+
+1. Zip your version of ```$HOME/.load-test-in-a-box/sutApp``` and name the zip file  'sutApp.zip'.  As mentioned above, the folder ```sutApp``` must not be in the zip -- just that folder's child files & folders.
+1. Update the uber jar by surgically overwriting the default zip ```BOOT-INF/classes/sutApp.zip``` with the one made above.
 
 # Advanced SUT Configuration
 
