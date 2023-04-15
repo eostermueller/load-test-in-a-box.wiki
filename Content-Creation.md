@@ -14,11 +14,27 @@ Instructions on how using the load-test-in-a-box original uber jar file to downl
 
 After following Steps 1 & 2 above, on your own workstation, you should have you own code running inside load-test-in-a-box and a click-to-fail link working and tested.
 1. Stop the SUT and the uber jar (aka the agent).  
-1. Add everything downstream from ```$HOME/.load-test-in-a-box/sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  Just to be clear, the folder ```sutApp``` must NOT be in the repo -- just the child files/folders.
-1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository violates the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
-```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
+1. Add everything downstream from ```$HOME/.load-test-in-a-box/sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  Just to be clear, the folder ```sutApp``` must NOT be in the repo -- just its child files/folders.
 
-# Adding code with Additional Dependencies
+    ```IMPORTANT NOTE:  Unfortunately, this repo won't build on its own, because it has a dependency on com\github\eostermueller\workload\0.0.4\workload-0.0.4.jar which currently is only distributed in the uber jar, and it gets unpacked to $HOME/.load-test-in-a-box\repository\com\github\eostermueller\workload\0.0.4\workload-0.0.4.jar.  Someday, this should be made available on mvnrepository.com.```
+1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository violates the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
+
+    ```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
+
+# Advanced SUT Configuration
+
+### Add SUT Dependent Jars
+Want to distribute your own code that depends on jar files not already in load-test-in-a-box?
+1. Place your dependencies in the <dependencies> section of the pom.xml in the repository created above.
+1. Switch from "offline" mode to "online" mode.
+
+    In $HOME/.load-test-in-a-box/load-test-in-a-box.json change the following to true.
+
+    ```  "mavenOnline" : false,```
+
+    IMPORTANT NOTE #1:  By making this change, you're abandoning the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
+
+### Bigger Changes
 
 If you want to add code with dependencies not already in the local Maven repository ( $HOME/.load-test-in-a-box/repository ), then you should [use these instructions](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) to build uber jar from scratch.  
 
