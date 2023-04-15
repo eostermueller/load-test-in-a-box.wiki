@@ -1,6 +1,6 @@
 
 # Overview:
-* load-test-in-a-box comes with two performance "scenario-puzzles" stored in markdown (.md) text files.  These stories about performance challenges faced by development teams.  But you can create whatever kind of content you like.  
+* load-test-in-a-box comes with two performance "scenario-puzzles" stored in markdown (.md) text files.  These are stories about performance challenges faced by development teams.  But you can create whatever kind of content you like, with Click-to-Fail links that launch your code.
 * The markdown is displayed in load-test-in-a-box's Angular GUI by [ngx-markdown](https://www.npmjs.com/package/ngx-markdown) which is powered by https://marked.js.org/.
 * The markdown files are stored in the same folder structure as the SUT.
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code..
