@@ -1,4 +1,4 @@
-After following "Content Creation" Steps 1 & 2 (detailed here)[https://github.com/eostermueller/load-test-in-a-box/wiki/Content-Creation] on your own workstation, you should have your own code running inside load-test-in-a-box and a click-to-fail link working and tested.
+After following "Content Creation" Steps 1 & 2 [detailed here](https://github.com/eostermueller/load-test-in-a-box/wiki/Content-Creation) on your own workstation, you should have your own code running inside load-test-in-a-box and a click-to-fail link working and tested.
 
 The following steps show how to distribute those changes so others can run them.
 
