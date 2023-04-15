@@ -17,7 +17,7 @@ After following Steps 1 & 2 above, on your own workstation, you should have you 
 1. Add everything downstream from ```$HOME/.load-test-in-a-box/sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  Just to be clear, the folder ```sutApp``` must NOT be in the repo -- just its child files/folders.
 
     ```IMPORTANT NOTE:  Unfortunately, this repo won't build on its own, because it has a dependency on com\github\eostermueller\workload\0.0.4\workload-0.0.4.jar which currently is only distributed in the uber jar, and it gets unpacked to $HOME/.load-test-in-a-box\repository\com\github\eostermueller\workload\0.0.4\workload-0.0.4.jar.  Someday, this should be made available on mvnrepository.com.```
-1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository violates the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
+1. Restart the uber jar with the parameters below.  WARNING:  this will delete all files downstream from ```$HOME/.load-test-in-a-box/sutApp``` and replace them with the contents of the specified github repo. And yes, the retrieval of this github repository abandons the [No Friction Distribution policy](https://github.com/eostermueller/load-test-in-a-box/wiki/No-Friction-Distribution).
 
     ```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
 
