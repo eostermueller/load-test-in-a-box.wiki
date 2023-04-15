@@ -26,6 +26,8 @@ Want to distribute your own code that depends on jar files not already in load-t
 
 ### Bigger Changes
 
-If you want to make/distribute changes not detailed above, [use these instructions](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) to build uber jar from scratch.  For example, you may want to launch additional backend systems, say a [Kafka](https://kafka.apache.org/) or ActiveMQ server.  Have a look at [processManager](https://github.com/eostermueller/load-test-in-a-box/tree/master/processManager) to launch Kafka or ActiveMQ processes.  Also consider adding methods to the SUT's ```AppContext``` to get connection strings to the new servers you're launching.  For example, AppContext dishes out connections to both H2 and Wiremock.
+If you want to make/distribute changes not detailed above, [use these instructions](https://github.com/eostermueller/load-test-in-a-box/wiki/Build) to build uber jar from scratch.  
+
+For example, let's say you want to launch additional backend systems, say a [Kafka](https://kafka.apache.org/) or ActiveMQ server.  You would update the [processManager](https://github.com/eostermueller/load-test-in-a-box/tree/master/processManager) to launch Kafka or ActiveMQ processes.  Also consider adding methods to the SUT's [AppContext](https://github.com/eostermueller/load-test-in-a-box_sut_sample/blob/master/src/main/java/com/github/eostermueller/tjp2/AppContext.java) to get connection strings to the new servers you're launching.  For example, AppContext dishes out connections to both H2 and Wiremock.
 
 
