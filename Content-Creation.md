@@ -6,7 +6,7 @@ This page is for people who want to write/run/distribute their own code inside l
 
 # Step 2:  Create your own Scenario-Puzzles
 
-[These instructions help you](Create-Markdown-With-Click-to-Fail-Links) author your own quizzes or stories or other content with Click-to-Fail links that launch code that you've written.  load-test-in-a-box comes with two sample scenario-puzzles about teams struggling with performance that challenge end users to examine and understand the processing/performance characteristics of specific Java workloads.
+[These instructions help you](Create-Markdown-With-Click-to-Fail-Links) author your own [markdown-based](https://www.markdownguide.org/) quizzes or stories or other content with Click-to-Fail links that launch code that you've written.  load-test-in-a-box comes with two sample scenario-puzzles about teams struggling with performance that challenge end users to examine and understand the processing/performance characteristics of specific Java workloads.
 
 # Step 3:  Distribute
 
