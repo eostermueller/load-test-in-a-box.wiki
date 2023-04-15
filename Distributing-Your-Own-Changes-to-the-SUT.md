@@ -1,4 +1,7 @@
-After following Steps 1 & 2 above, on your own workstation, you should have you own code running inside load-test-in-a-box and a click-to-fail link working and tested.
+After following "Content Creation" Steps 1 & 2 (detailed here)[https://github.com/eostermueller/load-test-in-a-box/wiki/Content-Creation] on your own workstation, you should have your own code running inside load-test-in-a-box and a click-to-fail link working and tested.
+
+The following steps show how to distribute those changes so others can run them.
+
 1. Stop the SUT and the uber jar (aka the agent).  
 1. Add everything downstream from ```$HOME/.load-test-in-a-box/sutApp``` into a new github repository.  Would be helpful to exclude ```sutApp/log``` and ```sutApp/target```.  Just to be clear, the folder ```sutApp``` must NOT be in the repo -- just its child files/folders.
 
