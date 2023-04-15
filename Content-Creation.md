@@ -25,7 +25,7 @@ After following Steps 1 & 2 above, on your own workstation, you should have you 
 
 ### Add SUT Dependent Jars
 Want to distribute your own code that depends on jar files not already in load-test-in-a-box?
-1. Place your dependencies in the <dependencies> section of the pom.xml in the repository created above.
+1. Place your dependencies in the ```<dependencies>``` section of the pom.xml in the repository created above.
 1. Switch from "offline" mode to "online" mode.
 
     In $HOME/.load-test-in-a-box/load-test-in-a-box.json change the following to true.
