@@ -12,10 +12,15 @@ The following steps show how to distribute those changes so others can run them.
 
     ```java -Dcom.github.eostermueller.snail4j.sutGitCloneUrl=<my github url> -Dcom.github.eostermueller.snail4j.delete.sut=true -jar load-test-in-a-box_agent-0.0.4.jar```
 # Distribution Approach #2 -- A Bit Hacky
-If you like the above github.com repo approach, perhaps because you don't want to violate the No Friction Policy, you could instead 
+If you do not like the above github.com repo approach, perhaps because you don't want to violate the No Friction Policy, you could instead 
 
 1. Zip your version of ```$HOME/.load-test-in-a-box/sutApp``` and name the zip file  'sutApp.zip'.  As mentioned above, the folder ```sutApp``` must not be in the zip -- just that folder's child files & folders.
 1. Update the uber jar by surgically overwriting the default zip ```BOOT-INF/classes/sutApp.zip``` with the one made above.
+1. Rename the Uber jar file so people know it's yours and not ours.
+1. Keep in mind that the -D parameter ```com.github.eostermueller.snail4j.delete.sut=true``` mentioned above does the following:
+    1. At uber jar startup time...
+    1. It will delete the ```$HOME/.load-test-in-a-box/sutApp``` folder
+    1. and the main installation process that runs with each uber jar startup will unpack sutApp.zip inside the Uber jar to ```$HOME/.load-test-in-a-box/sutApp```.
 
 # Advanced SUT Configuration
 
