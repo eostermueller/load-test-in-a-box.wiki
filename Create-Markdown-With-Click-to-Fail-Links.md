@@ -5,6 +5,7 @@
 * The markdown files are stored in the same folder structure as the SUT.  The markdown files that come with load-test-in-a-box are [here](https://github.com/eostermueller/load-test-in-a-box_sut_sample/tree/master/src/main/resources/com/github/eostermueller/tjp2/markdown/part01). 
 * The doc below will show you how to make special hyperlinks that your end users can click on to run your Java code.
 * This doc will use the following screenshot for as an example.  
+* There is a single 'Click-to-Fail' link in the screenshot -- it's a blue link the the text '(gomer)'
 * The content for the material in the yellow rectangle comes from three markdown text files that must reside in a single folder. 
   ![image](https://user-images.githubusercontent.com/175773/224579592-4c11b331-3611-46b9-b1bd-86207ed5be0d.png)
 
